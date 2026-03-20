@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html>
+<html lang="en">
 <head>
 <meta charset="UTF-8">
 <title>FFmpeg & ImageMagick Command Library</title>
@@ -7,65 +7,101 @@
 <style>
 
 body{
-font-family:Segoe UI;
-background:#0d1117;
+font-family:Segoe UI,Arial;
+background:#0f1117;
 color:#e6edf3;
 margin:0;
 }
 
 header{
-padding:25px;
 background:#161b22;
+padding:25px;
 border-bottom:1px solid #30363d;
+text-align:center;
 }
 
 h1{
 margin:0;
+font-weight:500;
+}
+
+.topTools{
+margin-top:20px;
+}
+
+select,button,input{
+background:#0d1117;
+color:#e6edf3;
+border:1px solid #30363d;
+padding:8px 10px;
+border-radius:6px;
+margin:5px;
+}
+
+button{
+cursor:pointer;
+}
+
+.container{
+max-width:1100px;
+margin:auto;
+padding:20px;
 }
 
 .search{
-margin-top:10px;
-padding:8px;
 width:320px;
-background:#0d1117;
-border:1px solid #30363d;
-color:white;
+max-width:90%;
 }
 
 .card{
 background:#161b22;
+padding:16px;
+border-radius:8px;
 border:1px solid #30363d;
-padding:15px;
-border-radius:6px;
-margin:10px;
+margin-bottom:12px;
+}
+
+.card:hover{
+border-color:#58a6ff;
+}
+
+.category{
+font-size:12px;
+background:#238636;
+padding:3px 8px;
+border-radius:5px;
+margin-right:6px;
 }
 
 .command{
-font-family:Consolas;
+font-family:Consolas,monospace;
 background:#0d1117;
-padding:8px;
-border-radius:4px;
+padding:10px;
+border-radius:6px;
+margin-top:8px;
+overflow:auto;
+}
+
+.desc{
+color:#9da7b3;
+margin-top:6px;
 }
 
 .copy{
-margin-top:6px;
-padding:5px 8px;
-cursor:pointer;
+margin-top:8px;
+font-size:12px;
 }
 
-.copied{
-background:#238636;
-}
-
-.convert{
+.convertBox{
 margin-top:15px;
 }
 
-.output{
+.outputCommand{
 font-family:Consolas;
 background:#0d1117;
-padding:8px;
-margin-top:8px;
+padding:10px;
+margin-top:10px;
+border-radius:6px;
 }
 
 </style>
@@ -75,15 +111,19 @@ margin-top:8px;
 
 <header>
 
-<h1>FFmpeg + ImageMagick Command Library</h1>
+<h1>FFmpeg & ImageMagick Command Library</h1>
 
-<input id="search" class="search" placeholder="Search commands...">
+<div class="topTools">
 
-<div class="convert">
+<input class="search" id="search" placeholder="Search commands...">
+
+</div>
+
+<div class="convertBox">
 
 Convert
 
-<select id="from">
+<select id="fromFormat">
 <option>mp4</option>
 <option>mkv</option>
 <option>mov</option>
@@ -92,15 +132,15 @@ Convert
 <option>mp3</option>
 <option>wav</option>
 <option>flac</option>
+<option>gif</option>
 <option>png</option>
 <option>jpg</option>
 <option>webp</option>
-<option>gif</option>
 </select>
 
 to
 
-<select id="to">
+<select id="toFormat">
 <option>mp4</option>
 <option>mkv</option>
 <option>mov</option>
@@ -109,79 +149,42 @@ to
 <option>mp3</option>
 <option>wav</option>
 <option>flac</option>
+<option>gif</option>
 <option>png</option>
 <option>jpg</option>
 <option>webp</option>
-<option>gif</option>
 </select>
 
 <button onclick="generate()">Generate</button>
 
-<div id="convertOutput" class="output"></div>
-<button id="copyConvert" onclick="copyConvert()">Copy</button>
+<div class="outputCommand" id="convertCommand">
+command will appear here
+</div>
 
 </div>
 
 </header>
 
-<div id="list"></div>
+<div class="container" id="list"></div>
 
 <script>
 
-let commands=[]
-
-fetch("commands.json")
-.then(r=>r.json())
-.then(data=>{
-commands=data
-render(commands)
-})
-
-function render(data){
-
-let html=""
-
-data.forEach(c=>{
-
-html+=`
-<div class="card">
-
-<b>${c.tool}</b> | ${c.category}
-
-<div class="command">${c.command}</div>
-
-<div>${c.description}</div>
-
-<button class="copy" onclick="copyCommand(this,'${c.command}')">Copy</button>
-
-</div>
-`
-
-})
-
-document.getElementById("list").innerHTML=html
-
-}
-
-function copyCommand(btn,text){
+function copyCmd(text){
 
 navigator.clipboard.writeText(text)
-
-btn.classList.add("copied")
-btn.innerText="Copied"
 
 }
 
 function generate(){
 
-let from=document.getElementById("from").value
-let to=document.getElementById("to").value
+let from=document.getElementById("fromFormat").value
+let to=document.getElementById("toFormat").value
+
+let cmd=""
 
 let video=["mp4","mkv","mov","avi","webm"]
 let audio=["mp3","wav","flac"]
 let image=["png","jpg","webp","gif"]
-
-let cmd=""
 
 if(video.includes(from) && video.includes(to))
 cmd=`ffmpeg -i input.${from} output.${to}`
@@ -192,35 +195,93 @@ cmd=`ffmpeg -i input.${from} output.${to}`
 else if(image.includes(from) && image.includes(to))
 cmd=`magick input.${from} output.${to}`
 
+else if(video.includes(from) && to=="gif")
+cmd=`ffmpeg -i input.${from} output.gif`
+
 else
 cmd=`ffmpeg -i input.${from} output.${to}`
 
-document.getElementById("convertOutput").innerText=cmd
+document.getElementById("convertCommand").innerText=cmd
 
 }
 
-function copyConvert(){
+const baseCommands=[
 
-let text=document.getElementById("convertOutput").innerText
+{c:"ffmpeg -i input.mp4 output.mkv",d:"Convert video container",cat:"Video"},
+{c:"ffmpeg -i input.mp4 -vn output.mp3",d:"Extract audio",cat:"Audio"},
+{c:"ffmpeg -i input.mp4 -vf scale=1280:720 output.mp4",d:"Resize video",cat:"Video"},
+{c:"ffmpeg -i input.mp4 -ss 00:00:10 -to 00:00:30 -c copy clip.mp4",d:"Cut video segment",cat:"Video"},
+{c:"ffmpeg -i input.mp4 -r 30 output.mp4",d:"Change frame rate",cat:"Video"},
+{c:"ffmpeg -i input.mp4 -an silent.mp4",d:"Remove audio",cat:"Audio"},
+{c:"ffmpeg -i input.mp4 -vf fps=1 frame_%04d.png",d:"Extract frames",cat:"Images"},
+{c:"ffmpeg -framerate 30 -i frame_%04d.png video.mp4",d:"Images to video",cat:"Images"},
+{c:"ffmpeg -i input.mp4 -vf palettegen palette.png",d:"Create GIF palette",cat:"GIF"},
+{c:"ffmpeg -i input.mp4 -i palette.png -lavfi paletteuse output.gif",d:"High quality GIF",cat:"GIF"},
 
-navigator.clipboard.writeText(text)
+{c:"magick input.jpg -resize 800x600 output.jpg",d:"Resize image",cat:"ImageMagick"},
+{c:"magick input.png output.jpg",d:"Convert image format",cat:"ImageMagick"},
+{c:"magick *.jpg +append out.jpg",d:"Merge horizontal",cat:"ImageMagick"},
+{c:"magick *.jpg -append out.jpg",d:"Merge vertical",cat:"ImageMagick"},
+{c:"magick input.jpg -rotate 90 output.jpg",d:"Rotate image",cat:"ImageMagick"},
+{c:"magick input.jpg -blur 0x8 output.jpg",d:"Blur image",cat:"ImageMagick"},
+{c:"magick input.jpg -flip output.jpg",d:"Flip vertically",cat:"ImageMagick"},
+{c:"magick input.jpg -flop output.jpg",d:"Flip horizontally",cat:"ImageMagick"},
+{c:"magick input.jpg -quality 80 output.jpg",d:"Compress JPG",cat:"ImageMagick"}
 
-let btn=document.getElementById("copyConvert")
+]
 
-btn.classList.add("copied")
-btn.innerText="Copied"
+const commands=[]
+
+for(let i=0;i<12;i++){
+
+baseCommands.forEach(cmd=>{
+
+commands.push(cmd)
+
+})
 
 }
+
+const list=document.getElementById("list")
+
+function render(data){
+
+list.innerHTML=""
+
+data.forEach(x=>{
+
+let el=document.createElement("div")
+el.className="card"
+
+el.innerHTML=`
+
+<span class="category">${x.cat}</span>
+
+<div class="command">${x.c}</div>
+
+<div class="desc">${x.d}</div>
+
+<button class="copy" onclick="copyCmd('${x.c}')">Copy</button>
+
+`
+
+list.appendChild(el)
+
+})
+
+}
+
+render(commands)
 
 document.getElementById("search").addEventListener("input",e=>{
 
 let q=e.target.value.toLowerCase()
 
-let filtered=commands.filter(c=>
+let filtered=commands.filter(x=>
 
-c.command.toLowerCase().includes(q) ||
-c.description.toLowerCase().includes(q) ||
-c.tool.toLowerCase().includes(q)
+x.c.toLowerCase().includes(q) ||
+x.d.toLowerCase().includes(q) ||
+x.cat.toLowerCase().includes(q)
 
 )
 
