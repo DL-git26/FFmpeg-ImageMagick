@@ -1,0 +1,3278 @@
+[
+  {
+    "tool": "FFmpeg",
+    "category": "General",
+    "command": "ffmpeg -i",
+    "description": "FFmpeg option from General documentation"
+  },
+  {
+    "tool": "FFmpeg",
+    "category": "General",
+    "command": "ffmpeg -map",
+    "description": "FFmpeg option from General documentation"
+  },
+  {
+    "tool": "FFmpeg",
+    "category": "General",
+    "command": "ffmpeg -map 0:1",
+    "description": "FFmpeg option from General documentation"
+  },
+  {
+    "tool": "FFmpeg",
+    "category": "General",
+    "command": "ffmpeg -c copy",
+    "description": "FFmpeg option from General documentation"
+  },
+  {
+    "tool": "FFmpeg",
+    "category": "General",
+    "command": "ffmpeg -dec",
+    "description": "FFmpeg option from General documentation"
+  },
+  {
+    "tool": "FFmpeg",
+    "category": "General",
+    "command": "ffmpeg -vn / -an / -sn / -dn",
+    "description": "FFmpeg option from General documentation"
+  },
+  {
+    "tool": "FFmpeg",
+    "category": "General",
+    "command": "ffmpeg -codec",
+    "description": "FFmpeg option from General documentation"
+  },
+  {
+    "tool": "FFmpeg",
+    "category": "General",
+    "command": "ffmpeg -map 1:a",
+    "description": "FFmpeg option from General documentation"
+  },
+  {
+    "tool": "FFmpeg",
+    "category": "General",
+    "command": "ffmpeg -an",
+    "description": "FFmpeg option from General documentation"
+  },
+  {
+    "tool": "FFmpeg",
+    "category": "General",
+    "command": "ffmpeg -filter_complex",
+    "description": "FFmpeg option from General documentation"
+  },
+  {
+    "tool": "FFmpeg",
+    "category": "General",
+    "command": "ffmpeg -codec:a:1 ac3",
+    "description": "FFmpeg option from General documentation"
+  },
+  {
+    "tool": "FFmpeg",
+    "category": "General",
+    "command": "ffmpeg -b:a 128k",
+    "description": "FFmpeg option from General documentation"
+  },
+  {
+    "tool": "FFmpeg",
+    "category": "General",
+    "command": "ffmpeg -codec copy",
+    "description": "FFmpeg option from General documentation"
+  },
+  {
+    "tool": "FFmpeg",
+    "category": "General",
+    "command": "ffmpeg -codec: copy",
+    "description": "FFmpeg option from General documentation"
+  },
+  {
+    "tool": "FFmpeg",
+    "category": "General",
+    "command": "ffmpeg -threads:1 4",
+    "description": "FFmpeg option from General documentation"
+  },
+  {
+    "tool": "FFmpeg",
+    "category": "General",
+    "command": "ffmpeg -loglevel debug",
+    "description": "FFmpeg option from General documentation"
+  },
+  {
+    "tool": "FFmpeg",
+    "category": "General",
+    "command": "ffmpeg -loglevel",
+    "description": "FFmpeg option from General documentation"
+  },
+  {
+    "tool": "FFmpeg",
+    "category": "General",
+    "command": "ffmpeg -ss",
+    "description": "FFmpeg option from General documentation"
+  },
+  {
+    "tool": "FFmpeg",
+    "category": "General",
+    "command": "ffmpeg -map_metadata",
+    "description": "FFmpeg option from General documentation"
+  },
+  {
+    "tool": "FFmpeg",
+    "category": "General",
+    "command": "ffmpeg -disposition",
+    "description": "FFmpeg option from General documentation"
+  },
+  {
+    "tool": "FFmpeg",
+    "category": "General",
+    "command": "ffmpeg -dispositions",
+    "description": "FFmpeg option from General documentation"
+  },
+  {
+    "tool": "FFmpeg",
+    "category": "General",
+    "command": "ffmpeg -discard",
+    "description": "FFmpeg option from General documentation"
+  },
+  {
+    "tool": "FFmpeg",
+    "category": "General",
+    "command": "ffmpeg -frames:d",
+    "description": "FFmpeg option from General documentation"
+  },
+  {
+    "tool": "FFmpeg",
+    "category": "General",
+    "command": "ffmpeg -nostats",
+    "description": "FFmpeg option from General documentation"
+  },
+  {
+    "tool": "FFmpeg",
+    "category": "General",
+    "command": "ffmpeg -stats_period",
+    "description": "FFmpeg option from General documentation"
+  },
+  {
+    "tool": "FFmpeg",
+    "category": "General",
+    "command": "ffmpeg -nostdin",
+    "description": "FFmpeg option from General documentation"
+  },
+  {
+    "tool": "FFmpeg",
+    "category": "General",
+    "command": "ffmpeg -fdebug ts",
+    "description": "FFmpeg option from General documentation"
+  },
+  {
+    "tool": "FFmpeg",
+    "category": "General",
+    "command": "ffmpeg -frames:v",
+    "description": "FFmpeg option from General documentation"
+  },
+  {
+    "tool": "FFmpeg",
+    "category": "General",
+    "command": "ffmpeg -r",
+    "description": "FFmpeg option from General documentation"
+  },
+  {
+    "tool": "FFmpeg",
+    "category": "General",
+    "command": "ffmpeg -autorotate",
+    "description": "FFmpeg option from General documentation"
+  },
+  {
+    "tool": "FFmpeg",
+    "category": "General",
+    "command": "ffmpeg -display_hflip",
+    "description": "FFmpeg option from General documentation"
+  },
+  {
+    "tool": "FFmpeg",
+    "category": "General",
+    "command": "ffmpeg -display_vflip",
+    "description": "FFmpeg option from General documentation"
+  },
+  {
+    "tool": "FFmpeg",
+    "category": "General",
+    "command": "ffmpeg -display_rotation",
+    "description": "FFmpeg option from General documentation"
+  },
+  {
+    "tool": "FFmpeg",
+    "category": "General",
+    "command": "ffmpeg -codec:v",
+    "description": "FFmpeg option from General documentation"
+  },
+  {
+    "tool": "FFmpeg",
+    "category": "General",
+    "command": "ffmpeg -filter:v",
+    "description": "FFmpeg option from General documentation"
+  },
+  {
+    "tool": "FFmpeg",
+    "category": "General",
+    "command": "ffmpeg -pix_fmts",
+    "description": "FFmpeg option from General documentation"
+  },
+  {
+    "tool": "FFmpeg",
+    "category": "General",
+    "command": "ffmpeg -tag:v",
+    "description": "FFmpeg option from General documentation"
+  },
+  {
+    "tool": "FFmpeg",
+    "category": "General",
+    "command": "ffmpeg -enc_time_base",
+    "description": "FFmpeg option from General documentation"
+  },
+  {
+    "tool": "FFmpeg",
+    "category": "General",
+    "command": "ffmpeg --enable-libvpl",
+    "description": "FFmpeg option from General documentation"
+  },
+  {
+    "tool": "FFmpeg",
+    "category": "General",
+    "command": "ffmpeg --enable-libmfx",
+    "description": "FFmpeg option from General documentation"
+  },
+  {
+    "tool": "FFmpeg",
+    "category": "General",
+    "command": "ffmpeg -frames:a",
+    "description": "FFmpeg option from General documentation"
+  },
+  {
+    "tool": "FFmpeg",
+    "category": "General",
+    "command": "ffmpeg -codec:a",
+    "description": "FFmpeg option from General documentation"
+  },
+  {
+    "tool": "FFmpeg",
+    "category": "General",
+    "command": "ffmpeg -sample_fmts",
+    "description": "FFmpeg option from General documentation"
+  },
+  {
+    "tool": "FFmpeg",
+    "category": "General",
+    "command": "ffmpeg -filter:a",
+    "description": "FFmpeg option from General documentation"
+  },
+  {
+    "tool": "FFmpeg",
+    "category": "General",
+    "command": "ffmpeg -tag:a",
+    "description": "FFmpeg option from General documentation"
+  },
+  {
+    "tool": "FFmpeg",
+    "category": "General",
+    "command": "ffmpeg -channel_layout",
+    "description": "FFmpeg option from General documentation"
+  },
+  {
+    "tool": "FFmpeg",
+    "category": "General",
+    "command": "ffmpeg -codec:s",
+    "description": "FFmpeg option from General documentation"
+  },
+  {
+    "tool": "FFmpeg",
+    "category": "General",
+    "command": "ffmpeg -re",
+    "description": "FFmpeg option from General documentation"
+  },
+  {
+    "tool": "FFmpeg",
+    "category": "General",
+    "command": "ffmpeg -readrate 1",
+    "description": "FFmpeg option from General documentation"
+  },
+  {
+    "tool": "FFmpeg",
+    "category": "General",
+    "command": "ffmpeg -af apad",
+    "description": "FFmpeg option from General documentation"
+  },
+  {
+    "tool": "FFmpeg",
+    "category": "General",
+    "command": "ffmpeg -shortest",
+    "description": "FFmpeg option from General documentation"
+  },
+  {
+    "tool": "FFmpeg",
+    "category": "General",
+    "command": "ffmpeg -ss 50",
+    "description": "FFmpeg option from General documentation"
+  },
+  {
+    "tool": "FFmpeg",
+    "category": "General",
+    "command": "ffmpeg -shortest_buf_duration",
+    "description": "FFmpeg option from General documentation"
+  },
+  {
+    "tool": "FFmpeg",
+    "category": "General",
+    "command": "ffmpeg -copyts",
+    "description": "FFmpeg option from General documentation"
+  },
+  {
+    "tool": "FFmpeg",
+    "category": "General",
+    "command": "ffmpeg -bsfs",
+    "description": "FFmpeg option from General documentation"
+  },
+  {
+    "tool": "FFmpeg",
+    "category": "General",
+    "command": "ffmpeg -noauto_conversion_filters",
+    "description": "FFmpeg option from General documentation"
+  },
+  {
+    "tool": "FFmpeg",
+    "category": "General",
+    "command": "ffmpeg -vcodec libvpx",
+    "description": "FFmpeg option from General documentation"
+  },
+  {
+    "tool": "FFmpeg",
+    "category": "General",
+    "command": "ffmpeg -vpre 1080p",
+    "description": "FFmpeg option from General documentation"
+  },
+  {
+    "tool": "FFmpeg",
+    "category": "General",
+    "command": "ffmpeg -pre 1080p",
+    "description": "FFmpeg option from General documentation"
+  },
+  {
+    "tool": "FFmpeg",
+    "category": "General",
+    "command": "ffmpeg -vstats",
+    "description": "FFmpeg option from General documentation"
+  },
+  {
+    "tool": "FFmpeg",
+    "category": "General",
+    "command": "ffmpeg -vstats_file",
+    "description": "FFmpeg option from General documentation"
+  },
+  {
+    "tool": "FFmpeg",
+    "category": "General",
+    "command": "ffmpeg -vstats_version",
+    "description": "FFmpeg option from General documentation"
+  },
+  {
+    "tool": "FFmpeg",
+    "category": "General",
+    "command": "ffmpeg --enable-libmp3lame",
+    "description": "FFmpeg option from General documentation"
+  },
+  {
+    "tool": "FFmpeg",
+    "category": "General",
+    "command": "ffmpeg -t",
+    "description": "FFmpeg option from General documentation"
+  },
+  {
+    "tool": "FFmpeg",
+    "category": "General",
+    "command": "ffmpeg -pattern_type glob",
+    "description": "FFmpeg option from General documentation"
+  },
+  {
+    "tool": "FFmpeg",
+    "category": "Filters",
+    "command": "ffmpeg --disable-filters",
+    "description": "FFmpeg option from Filters documentation"
+  },
+  {
+    "tool": "FFmpeg",
+    "category": "Filters",
+    "command": "ffmpeg -351",
+    "description": "FFmpeg option from Filters documentation"
+  },
+  {
+    "tool": "FFmpeg",
+    "category": "Filters",
+    "command": "ffmpeg -1",
+    "description": "FFmpeg option from Filters documentation"
+  },
+  {
+    "tool": "FFmpeg",
+    "category": "Filters",
+    "command": "ffmpeg --enable-pocketsphinx",
+    "description": "FFmpeg option from Filters documentation"
+  },
+  {
+    "tool": "FFmpeg",
+    "category": "Filters",
+    "command": "ffmpeg --enable-libbs2b",
+    "description": "FFmpeg option from Filters documentation"
+  },
+  {
+    "tool": "FFmpeg",
+    "category": "Filters",
+    "command": "ffmpeg -70/-70|-60/-20|1/0",
+    "description": "FFmpeg option from Filters documentation"
+  },
+  {
+    "tool": "FFmpeg",
+    "category": "Filters",
+    "command": "ffmpeg -acodec pcm_s24le",
+    "description": "FFmpeg option from Filters documentation"
+  },
+  {
+    "tool": "FFmpeg",
+    "category": "Filters",
+    "command": "ffmpeg --enable-ladspa",
+    "description": "FFmpeg option from Filters documentation"
+  },
+  {
+    "tool": "FFmpeg",
+    "category": "Filters",
+    "command": "ffmpeg -ar",
+    "description": "FFmpeg option from Filters documentation"
+  },
+  {
+    "tool": "FFmpeg",
+    "category": "Filters",
+    "command": "ffmpeg --enable-lv2",
+    "description": "FFmpeg option from Filters documentation"
+  },
+  {
+    "tool": "FFmpeg",
+    "category": "Filters",
+    "command": "ffmpeg --enable-librubberband",
+    "description": "FFmpeg option from Filters documentation"
+  },
+  {
+    "tool": "FFmpeg",
+    "category": "Filters",
+    "command": "ffmpeg --enable-libmysofa",
+    "description": "FFmpeg option from Filters documentation"
+  },
+  {
+    "tool": "FFmpeg",
+    "category": "Filters",
+    "command": "ffmpeg --enable-libflite",
+    "description": "FFmpeg option from Filters documentation"
+  },
+  {
+    "tool": "FFmpeg",
+    "category": "Filters",
+    "command": "ffmpeg --enable-libtensorflow",
+    "description": "FFmpeg option from Filters documentation"
+  },
+  {
+    "tool": "FFmpeg",
+    "category": "Filters",
+    "command": "ffmpeg --enable-libopenvino",
+    "description": "FFmpeg option from Filters documentation"
+  },
+  {
+    "tool": "FFmpeg",
+    "category": "Filters",
+    "command": "ffmpeg --enable-libtorch\n--extra-cflags=-I/libtorch_root/libtorch/include\n--extra-cflags=-I/libtorch_root/libtorch/include/torch/csrc/api/include\n--extra-ldflags=-L/libtorch_root/libtorch/lib/",
+    "description": "FFmpeg option from Filters documentation"
+  },
+  {
+    "tool": "FFmpeg",
+    "category": "Filters",
+    "command": "ffmpeg --enable-libfreetype",
+    "description": "FFmpeg option from Filters documentation"
+  },
+  {
+    "tool": "FFmpeg",
+    "category": "Filters",
+    "command": "ffmpeg --enable-libharfbuzz",
+    "description": "FFmpeg option from Filters documentation"
+  },
+  {
+    "tool": "FFmpeg",
+    "category": "Filters",
+    "command": "ffmpeg --enable-libfontconfig",
+    "description": "FFmpeg option from Filters documentation"
+  },
+  {
+    "tool": "FFmpeg",
+    "category": "Filters",
+    "command": "ffmpeg --enable-libfribidi",
+    "description": "FFmpeg option from Filters documentation"
+  },
+  {
+    "tool": "FFmpeg",
+    "category": "Filters",
+    "command": "ffmpeg --enable-cairo",
+    "description": "FFmpeg option from Filters documentation"
+  },
+  {
+    "tool": "FFmpeg",
+    "category": "Filters",
+    "command": "ffmpeg -pix_fmt",
+    "description": "FFmpeg option from Filters documentation"
+  },
+  {
+    "tool": "FFmpeg",
+    "category": "Filters",
+    "command": "ffmpeg -1000.0",
+    "description": "FFmpeg option from Filters documentation"
+  },
+  {
+    "tool": "FFmpeg",
+    "category": "Filters",
+    "command": "ffmpeg -1.0",
+    "description": "FFmpeg option from Filters documentation"
+  },
+  {
+    "tool": "FFmpeg",
+    "category": "Filters",
+    "command": "ffmpeg --enable-frei0r",
+    "description": "FFmpeg option from Filters documentation"
+  },
+  {
+    "tool": "FFmpeg",
+    "category": "Filters",
+    "command": "ffmpeg -stats_mux_pre",
+    "description": "FFmpeg option from Filters documentation"
+  },
+  {
+    "tool": "FFmpeg",
+    "category": "Filters",
+    "command": "ffmpeg -stats_mux_pre_fmt=\"{ptsi} {pts} {tb}\"",
+    "description": "FFmpeg option from Filters documentation"
+  },
+  {
+    "tool": "FFmpeg",
+    "category": "Filters",
+    "command": "ffmpeg -3.14",
+    "description": "FFmpeg option from Filters documentation"
+  },
+  {
+    "tool": "FFmpeg",
+    "category": "Filters",
+    "command": "ffmpeg --enable-libopencolorio",
+    "description": "FFmpeg option from Filters documentation"
+  },
+  {
+    "tool": "FFmpeg",
+    "category": "Filters",
+    "command": "ffmpeg --enable-libtesseract",
+    "description": "FFmpeg option from Filters documentation"
+  },
+  {
+    "tool": "FFmpeg",
+    "category": "Filters",
+    "command": "ffmpeg --enable-libopencv",
+    "description": "FFmpeg option from Filters documentation"
+  },
+  {
+    "tool": "FFmpeg",
+    "category": "Filters",
+    "command": "ffmpeg --enable-libqrencode",
+    "description": "FFmpeg option from Filters documentation"
+  },
+  {
+    "tool": "FFmpeg",
+    "category": "Filters",
+    "command": "ffmpeg --enable-libquirc",
+    "description": "FFmpeg option from Filters documentation"
+  },
+  {
+    "tool": "FFmpeg",
+    "category": "Filters",
+    "command": "ffmpeg --:--:--:--",
+    "description": "FFmpeg option from Filters documentation"
+  },
+  {
+    "tool": "FFmpeg",
+    "category": "Filters",
+    "command": "ffmpeg -n",
+    "description": "FFmpeg option from Filters documentation"
+  },
+  {
+    "tool": "FFmpeg",
+    "category": "Filters",
+    "command": "ffmpeg --enable-libass",
+    "description": "FFmpeg option from Filters documentation"
+  },
+  {
+    "tool": "FFmpeg",
+    "category": "Filters",
+    "command": "ffmpeg --enable-libvidstab",
+    "description": "FFmpeg option from Filters documentation"
+  },
+  {
+    "tool": "FFmpeg",
+    "category": "Filters",
+    "command": "ffmpeg --enable-libzimg",
+    "description": "FFmpeg option from Filters documentation"
+  },
+  {
+    "tool": "FFmpeg",
+    "category": "Filters",
+    "command": "ffmpeg -hwaccel cuda",
+    "description": "FFmpeg option from Filters documentation"
+  },
+  {
+    "tool": "FFmpeg",
+    "category": "Filters",
+    "command": "ffmpeg -hwaccel_output_format cuda",
+    "description": "FFmpeg option from Filters documentation"
+  },
+  {
+    "tool": "FFmpeg",
+    "category": "Filters",
+    "command": "ffmpeg --enable-cuda-nvcc --enable-nonfree",
+    "description": "FFmpeg option from Filters documentation"
+  },
+  {
+    "tool": "FFmpeg",
+    "category": "Filters",
+    "command": "ffmpeg --enable-cuda-llvm",
+    "description": "FFmpeg option from Filters documentation"
+  },
+  {
+    "tool": "FFmpeg",
+    "category": "Filters",
+    "command": "ffmpeg --enable-nonfree --enable-libnpp",
+    "description": "FFmpeg option from Filters documentation"
+  },
+  {
+    "tool": "FFmpeg",
+    "category": "Filters",
+    "command": "ffmpeg --enable-opencl",
+    "description": "FFmpeg option from Filters documentation"
+  },
+  {
+    "tool": "FFmpeg",
+    "category": "Filters",
+    "command": "ffmpeg -v verbose",
+    "description": "FFmpeg option from Filters documentation"
+  },
+  {
+    "tool": "FFmpeg",
+    "category": "Filters",
+    "command": "ffmpeg --enable-vaapi",
+    "description": "FFmpeg option from Filters documentation"
+  },
+  {
+    "tool": "FFmpeg",
+    "category": "Filters",
+    "command": "ffmpeg --enable-videotoolbox",
+    "description": "FFmpeg option from Filters documentation"
+  },
+  {
+    "tool": "FFmpeg",
+    "category": "Filters",
+    "command": "ffmpeg --enable-vulkan",
+    "description": "FFmpeg option from Filters documentation"
+  },
+  {
+    "tool": "FFmpeg",
+    "category": "Filters",
+    "command": "ffmpeg --enable-libglslang",
+    "description": "FFmpeg option from Filters documentation"
+  },
+  {
+    "tool": "FFmpeg",
+    "category": "Filters",
+    "command": "ffmpeg --enable-libshaderc",
+    "description": "FFmpeg option from Filters documentation"
+  },
+  {
+    "tool": "FFmpeg",
+    "category": "Filters",
+    "command": "ffmpeg -0.000001",
+    "description": "FFmpeg option from Filters documentation"
+  },
+  {
+    "tool": "FFmpeg",
+    "category": "Filters",
+    "command": "ffmpeg --enable-libzmq",
+    "description": "FFmpeg option from Filters documentation"
+  },
+  {
+    "tool": "FFmpeg",
+    "category": "Codecs",
+    "command": "ffmpeg --enable-lib",
+    "description": "FFmpeg option from Codecs documentation"
+  },
+  {
+    "tool": "FFmpeg",
+    "category": "Codecs",
+    "command": "ffmpeg --list-decoders",
+    "description": "FFmpeg option from Codecs documentation"
+  },
+  {
+    "tool": "FFmpeg",
+    "category": "Codecs",
+    "command": "ffmpeg --disable-decoders",
+    "description": "FFmpeg option from Codecs documentation"
+  },
+  {
+    "tool": "FFmpeg",
+    "category": "Codecs",
+    "command": "ffmpeg --enable-decoder=DECODER",
+    "description": "FFmpeg option from Codecs documentation"
+  },
+  {
+    "tool": "FFmpeg",
+    "category": "Codecs",
+    "command": "ffmpeg --disable-decoder=DECODER",
+    "description": "FFmpeg option from Codecs documentation"
+  },
+  {
+    "tool": "FFmpeg",
+    "category": "Codecs",
+    "command": "ffmpeg -decoders",
+    "description": "FFmpeg option from Codecs documentation"
+  },
+  {
+    "tool": "FFmpeg",
+    "category": "Codecs",
+    "command": "ffmpeg --enable-libdav1d",
+    "description": "FFmpeg option from Codecs documentation"
+  },
+  {
+    "tool": "FFmpeg",
+    "category": "Codecs",
+    "command": "ffmpeg --enable-libuavs3d",
+    "description": "FFmpeg option from Codecs documentation"
+  },
+  {
+    "tool": "FFmpeg",
+    "category": "Codecs",
+    "command": "ffmpeg --enable-libcelt",
+    "description": "FFmpeg option from Codecs documentation"
+  },
+  {
+    "tool": "FFmpeg",
+    "category": "Codecs",
+    "command": "ffmpeg --enable-libgsm",
+    "description": "FFmpeg option from Codecs documentation"
+  },
+  {
+    "tool": "FFmpeg",
+    "category": "Codecs",
+    "command": "ffmpeg --enable-libilbc",
+    "description": "FFmpeg option from Codecs documentation"
+  },
+  {
+    "tool": "FFmpeg",
+    "category": "Codecs",
+    "command": "ffmpeg --enable-libmpeghdec --enable-nonfree",
+    "description": "FFmpeg option from Codecs documentation"
+  },
+  {
+    "tool": "FFmpeg",
+    "category": "Codecs",
+    "command": "ffmpeg --enable-libopencore-amrnb",
+    "description": "FFmpeg option from Codecs documentation"
+  },
+  {
+    "tool": "FFmpeg",
+    "category": "Codecs",
+    "command": "ffmpeg --enable-libopencore-amrwb",
+    "description": "FFmpeg option from Codecs documentation"
+  },
+  {
+    "tool": "FFmpeg",
+    "category": "Codecs",
+    "command": "ffmpeg --enable-libopus",
+    "description": "FFmpeg option from Codecs documentation"
+  },
+  {
+    "tool": "FFmpeg",
+    "category": "Codecs",
+    "command": "ffmpeg --enable-libaribcaption",
+    "description": "FFmpeg option from Codecs documentation"
+  },
+  {
+    "tool": "FFmpeg",
+    "category": "Codecs",
+    "command": "ffmpeg -subtitle_type",
+    "description": "FFmpeg option from Codecs documentation"
+  },
+  {
+    "tool": "FFmpeg",
+    "category": "Codecs",
+    "command": "ffmpeg -canvas_size",
+    "description": "FFmpeg option from Codecs documentation"
+  },
+  {
+    "tool": "FFmpeg",
+    "category": "Codecs",
+    "command": "ffmpeg --enable-libzvbi",
+    "description": "FFmpeg option from Codecs documentation"
+  },
+  {
+    "tool": "FFmpeg",
+    "category": "Codecs",
+    "command": "ffmpeg --list-encoders",
+    "description": "FFmpeg option from Codecs documentation"
+  },
+  {
+    "tool": "FFmpeg",
+    "category": "Codecs",
+    "command": "ffmpeg --disable-encoders",
+    "description": "FFmpeg option from Codecs documentation"
+  },
+  {
+    "tool": "FFmpeg",
+    "category": "Codecs",
+    "command": "ffmpeg --enable-encoder=ENCODER",
+    "description": "FFmpeg option from Codecs documentation"
+  },
+  {
+    "tool": "FFmpeg",
+    "category": "Codecs",
+    "command": "ffmpeg --disable-encoder=ENCODER",
+    "description": "FFmpeg option from Codecs documentation"
+  },
+  {
+    "tool": "FFmpeg",
+    "category": "Codecs",
+    "command": "ffmpeg -encoders",
+    "description": "FFmpeg option from Codecs documentation"
+  },
+  {
+    "tool": "FFmpeg",
+    "category": "Codecs",
+    "command": "ffmpeg -profile:a aac_low -aac_pns 0",
+    "description": "FFmpeg option from Codecs documentation"
+  },
+  {
+    "tool": "FFmpeg",
+    "category": "Codecs",
+    "command": "ffmpeg -acodec ac3_fixed",
+    "description": "FFmpeg option from Codecs documentation"
+  },
+  {
+    "tool": "FFmpeg",
+    "category": "Codecs",
+    "command": "ffmpeg --enable-libfdk-aac",
+    "description": "FFmpeg option from Codecs documentation"
+  },
+  {
+    "tool": "FFmpeg",
+    "category": "Codecs",
+    "command": "ffmpeg --enable-gpl --enable-nonfree --enable-libfdk-aac",
+    "description": "FFmpeg option from Codecs documentation"
+  },
+  {
+    "tool": "FFmpeg",
+    "category": "Codecs",
+    "command": "ffmpeg --enable-liblc3",
+    "description": "FFmpeg option from Codecs documentation"
+  },
+  {
+    "tool": "FFmpeg",
+    "category": "Codecs",
+    "command": "ffmpeg --enable-libopencore-amrnb --enable-version3",
+    "description": "FFmpeg option from Codecs documentation"
+  },
+  {
+    "tool": "FFmpeg",
+    "category": "Codecs",
+    "command": "ffmpeg --enable-libshine",
+    "description": "FFmpeg option from Codecs documentation"
+  },
+  {
+    "tool": "FFmpeg",
+    "category": "Codecs",
+    "command": "ffmpeg --enable-libtwolame",
+    "description": "FFmpeg option from Codecs documentation"
+  },
+  {
+    "tool": "FFmpeg",
+    "category": "Codecs",
+    "command": "ffmpeg --enable-libvo-amrwbenc --enable-version3",
+    "description": "FFmpeg option from Codecs documentation"
+  },
+  {
+    "tool": "FFmpeg",
+    "category": "Codecs",
+    "command": "ffmpeg --enable-libvorbis",
+    "description": "FFmpeg option from Codecs documentation"
+  },
+  {
+    "tool": "FFmpeg",
+    "category": "Codecs",
+    "command": "ffmpeg -g",
+    "description": "FFmpeg option from Codecs documentation"
+  },
+  {
+    "tool": "FFmpeg",
+    "category": "Codecs",
+    "command": "ffmpeg -q:v",
+    "description": "FFmpeg option from Codecs documentation"
+  },
+  {
+    "tool": "FFmpeg",
+    "category": "Codecs",
+    "command": "ffmpeg -g 100",
+    "description": "FFmpeg option from Codecs documentation"
+  },
+  {
+    "tool": "FFmpeg",
+    "category": "Codecs",
+    "command": "ffmpeg -q:v 1",
+    "description": "FFmpeg option from Codecs documentation"
+  },
+  {
+    "tool": "FFmpeg",
+    "category": "Codecs",
+    "command": "ffmpeg -q:v 2",
+    "description": "FFmpeg option from Codecs documentation"
+  },
+  {
+    "tool": "FFmpeg",
+    "category": "Codecs",
+    "command": "ffmpeg -q:v 4",
+    "description": "FFmpeg option from Codecs documentation"
+  },
+  {
+    "tool": "FFmpeg",
+    "category": "Codecs",
+    "command": "ffmpeg -q:v 10",
+    "description": "FFmpeg option from Codecs documentation"
+  },
+  {
+    "tool": "FFmpeg",
+    "category": "Codecs",
+    "command": "ffmpeg -q:v 20",
+    "description": "FFmpeg option from Codecs documentation"
+  },
+  {
+    "tool": "FFmpeg",
+    "category": "Codecs",
+    "command": "ffmpeg -q:v 40",
+    "description": "FFmpeg option from Codecs documentation"
+  },
+  {
+    "tool": "FFmpeg",
+    "category": "Codecs",
+    "command": "ffmpeg -q:v 100",
+    "description": "FFmpeg option from Codecs documentation"
+  },
+  {
+    "tool": "FFmpeg",
+    "category": "Codecs",
+    "command": "ffmpeg -q:v 200",
+    "description": "FFmpeg option from Codecs documentation"
+  },
+  {
+    "tool": "FFmpeg",
+    "category": "Codecs",
+    "command": "ffmpeg -q:v 400",
+    "description": "FFmpeg option from Codecs documentation"
+  },
+  {
+    "tool": "FFmpeg",
+    "category": "Codecs",
+    "command": "ffmpeg -q:v 1000",
+    "description": "FFmpeg option from Codecs documentation"
+  },
+  {
+    "tool": "FFmpeg",
+    "category": "Codecs",
+    "command": "ffmpeg -pred 1",
+    "description": "FFmpeg option from Codecs documentation"
+  },
+  {
+    "tool": "FFmpeg",
+    "category": "Codecs",
+    "command": "ffmpeg --enable-librav1e",
+    "description": "FFmpeg option from Codecs documentation"
+  },
+  {
+    "tool": "FFmpeg",
+    "category": "Codecs",
+    "command": "ffmpeg --enable-libaom",
+    "description": "FFmpeg option from Codecs documentation"
+  },
+  {
+    "tool": "FFmpeg",
+    "category": "Codecs",
+    "command": "ffmpeg --enable-libsvtav1",
+    "description": "FFmpeg option from Codecs documentation"
+  },
+  {
+    "tool": "FFmpeg",
+    "category": "Codecs",
+    "command": "ffmpeg --enable-libsvtjpegxs",
+    "description": "FFmpeg option from Codecs documentation"
+  },
+  {
+    "tool": "FFmpeg",
+    "category": "Codecs",
+    "command": "ffmpeg --enable-libjxl",
+    "description": "FFmpeg option from Codecs documentation"
+  },
+  {
+    "tool": "FFmpeg",
+    "category": "Codecs",
+    "command": "ffmpeg --enable-libopenh264",
+    "description": "FFmpeg option from Codecs documentation"
+  },
+  {
+    "tool": "FFmpeg",
+    "category": "Codecs",
+    "command": "ffmpeg --enable-libtheora",
+    "description": "FFmpeg option from Codecs documentation"
+  },
+  {
+    "tool": "FFmpeg",
+    "category": "Codecs",
+    "command": "ffmpeg --enable-libvpx",
+    "description": "FFmpeg option from Codecs documentation"
+  },
+  {
+    "tool": "FFmpeg",
+    "category": "Codecs",
+    "command": "ffmpeg --enable-libx264",
+    "description": "FFmpeg option from Codecs documentation"
+  },
+  {
+    "tool": "FFmpeg",
+    "category": "Codecs",
+    "command": "ffmpeg -cgop",
+    "description": "FFmpeg option from Codecs documentation"
+  },
+  {
+    "tool": "FFmpeg",
+    "category": "Codecs",
+    "command": "ffmpeg --enable-libxvid --enable-gpl",
+    "description": "FFmpeg option from Codecs documentation"
+  },
+  {
+    "tool": "FFmpeg",
+    "category": "Codecs",
+    "command": "ffmpeg -vcodec",
+    "description": "FFmpeg option from Codecs documentation"
+  },
+  {
+    "tool": "FFmpeg",
+    "category": "Formats",
+    "command": "ffmpeg --list-demuxers",
+    "description": "FFmpeg option from Formats documentation"
+  },
+  {
+    "tool": "FFmpeg",
+    "category": "Formats",
+    "command": "ffmpeg --disable-demuxers",
+    "description": "FFmpeg option from Formats documentation"
+  },
+  {
+    "tool": "FFmpeg",
+    "category": "Formats",
+    "command": "ffmpeg --enable-demuxer=DEMUXER",
+    "description": "FFmpeg option from Formats documentation"
+  },
+  {
+    "tool": "FFmpeg",
+    "category": "Formats",
+    "command": "ffmpeg --disable-demuxer=DEMUXER",
+    "description": "FFmpeg option from Formats documentation"
+  },
+  {
+    "tool": "FFmpeg",
+    "category": "Formats",
+    "command": "ffmpeg -demuxers",
+    "description": "FFmpeg option from Formats documentation"
+  },
+  {
+    "tool": "FFmpeg",
+    "category": "Formats",
+    "command": "ffmpeg -formats",
+    "description": "FFmpeg option from Formats documentation"
+  },
+  {
+    "tool": "FFmpeg",
+    "category": "Formats",
+    "command": "ffmpeg -f dvdvideo",
+    "description": "FFmpeg option from Formats documentation"
+  },
+  {
+    "tool": "FFmpeg",
+    "category": "Formats",
+    "command": "ffmpeg --enable-libdvdnav",
+    "description": "FFmpeg option from Formats documentation"
+  },
+  {
+    "tool": "FFmpeg",
+    "category": "Formats",
+    "command": "ffmpeg --enable-libdvdread",
+    "description": "FFmpeg option from Formats documentation"
+  },
+  {
+    "tool": "FFmpeg",
+    "category": "Formats",
+    "command": "ffmpeg -assetmaps",
+    "description": "FFmpeg option from Formats documentation"
+  },
+  {
+    "tool": "FFmpeg",
+    "category": "Formats",
+    "command": "ffmpeg -f vapoursynth",
+    "description": "FFmpeg option from Formats documentation"
+  },
+  {
+    "tool": "FFmpeg",
+    "category": "Formats",
+    "command": "ffmpeg -i yourscript.vpy",
+    "description": "FFmpeg option from Formats documentation"
+  },
+  {
+    "tool": "FFmpeg",
+    "category": "Formats",
+    "command": "ffmpeg --list-muxers",
+    "description": "FFmpeg option from Formats documentation"
+  },
+  {
+    "tool": "FFmpeg",
+    "category": "Formats",
+    "command": "ffmpeg --disable-muxers",
+    "description": "FFmpeg option from Formats documentation"
+  },
+  {
+    "tool": "FFmpeg",
+    "category": "Formats",
+    "command": "ffmpeg --enable-muxer=MUXER",
+    "description": "FFmpeg option from Formats documentation"
+  },
+  {
+    "tool": "FFmpeg",
+    "category": "Formats",
+    "command": "ffmpeg --disable-muxer=MUXER",
+    "description": "FFmpeg option from Formats documentation"
+  },
+  {
+    "tool": "FFmpeg",
+    "category": "Formats",
+    "command": "ffmpeg -muxers",
+    "description": "FFmpeg option from Formats documentation"
+  },
+  {
+    "tool": "FFmpeg",
+    "category": "Formats",
+    "command": "ffmpeg -f codec2raw",
+    "description": "FFmpeg option from Formats documentation"
+  },
+  {
+    "tool": "FFmpeg",
+    "category": "Formats",
+    "command": "ffmpeg -f data",
+    "description": "FFmpeg option from Formats documentation"
+  },
+  {
+    "tool": "FFmpeg",
+    "category": "Formats",
+    "command": "ffmpeg -f g726",
+    "description": "FFmpeg option from Formats documentation"
+  },
+  {
+    "tool": "FFmpeg",
+    "category": "Formats",
+    "command": "ffmpeg -f g726le",
+    "description": "FFmpeg option from Formats documentation"
+  },
+  {
+    "tool": "FFmpeg",
+    "category": "Formats",
+    "command": "ffmpeg -movflags",
+    "description": "FFmpeg option from Formats documentation"
+  },
+  {
+    "tool": "FFmpeg",
+    "category": "Formats",
+    "command": "ffmpeg --enable-chromaprint",
+    "description": "FFmpeg option from Formats documentation"
+  },
+  {
+    "tool": "FFmpeg",
+    "category": "Formats",
+    "command": "ffmpeg -f",
+    "description": "FFmpeg option from Formats documentation"
+  },
+  {
+    "tool": "FFmpeg",
+    "category": "Devices",
+    "command": "ffmpeg --extra-cflags",
+    "description": "FFmpeg option from Devices documentation"
+  },
+  {
+    "tool": "FFmpeg",
+    "category": "Devices",
+    "command": "ffmpeg --extra-ldflags",
+    "description": "FFmpeg option from Devices documentation"
+  },
+  {
+    "tool": "FFmpeg",
+    "category": "Devices",
+    "command": "ffmpeg -list_formats 1",
+    "description": "FFmpeg option from Devices documentation"
+  },
+  {
+    "tool": "FFmpeg",
+    "category": "Devices",
+    "command": "ffmpeg -sources",
+    "description": "FFmpeg option from Devices documentation"
+  },
+  {
+    "tool": "FFmpeg",
+    "category": "Devices",
+    "command": "ffmpeg --enable-libiec61883",
+    "description": "FFmpeg option from Devices documentation"
+  },
+  {
+    "tool": "FFmpeg",
+    "category": "Devices",
+    "command": "ffmpeg --enable-libcdio",
+    "description": "FFmpeg option from Devices documentation"
+  },
+  {
+    "tool": "FFmpeg",
+    "category": "Devices",
+    "command": "ffmpeg --enable-libdc1394",
+    "description": "FFmpeg option from Devices documentation"
+  },
+  {
+    "tool": "FFmpeg",
+    "category": "Devices",
+    "command": "ffmpeg --enable-openal",
+    "description": "FFmpeg option from Devices documentation"
+  },
+  {
+    "tool": "FFmpeg",
+    "category": "Devices",
+    "command": "ffmpeg --enable-libpulse",
+    "description": "FFmpeg option from Devices documentation"
+  },
+  {
+    "tool": "FFmpeg",
+    "category": "Devices",
+    "command": "ffmpeg --enable-libv4l2",
+    "description": "FFmpeg option from Devices documentation"
+  },
+  {
+    "tool": "FFmpeg",
+    "category": "Devices",
+    "command": "ffmpeg -use_libv4l2",
+    "description": "FFmpeg option from Devices documentation"
+  },
+  {
+    "tool": "FFmpeg",
+    "category": "Devices",
+    "command": "ffmpeg -list_formats all",
+    "description": "FFmpeg option from Devices documentation"
+  },
+  {
+    "tool": "FFmpeg",
+    "category": "Devices",
+    "command": "ffmpeg -list_standards all",
+    "description": "FFmpeg option from Devices documentation"
+  },
+  {
+    "tool": "FFmpeg",
+    "category": "Devices",
+    "command": "ffmpeg -list_devices true",
+    "description": "FFmpeg option from Devices documentation"
+  },
+  {
+    "tool": "FFmpeg",
+    "category": "Devices",
+    "command": "ffmpeg --enable-libcaca",
+    "description": "FFmpeg option from Devices documentation"
+  },
+  {
+    "tool": "FFmpeg",
+    "category": "Devices",
+    "command": "ffmpeg -list_dither algorithms",
+    "description": "FFmpeg option from Devices documentation"
+  },
+  {
+    "tool": "FFmpeg",
+    "category": "Devices",
+    "command": "ffmpeg -list_dither antialiases",
+    "description": "FFmpeg option from Devices documentation"
+  },
+  {
+    "tool": "FFmpeg",
+    "category": "Devices",
+    "command": "ffmpeg -list_dither charsets",
+    "description": "FFmpeg option from Devices documentation"
+  },
+  {
+    "tool": "FFmpeg",
+    "category": "Devices",
+    "command": "ffmpeg -list_dither colors",
+    "description": "FFmpeg option from Devices documentation"
+  },
+  {
+    "tool": "FFmpeg",
+    "category": "Devices",
+    "command": "ffmpeg -sinks",
+    "description": "FFmpeg option from Devices documentation"
+  },
+  {
+    "tool": "FFmpeg",
+    "category": "Bitstream",
+    "command": "ffmpeg --list-bsfs",
+    "description": "FFmpeg option from Bitstream documentation"
+  },
+  {
+    "tool": "FFmpeg",
+    "category": "Bitstream",
+    "command": "ffmpeg --disable-bsfs",
+    "description": "FFmpeg option from Bitstream documentation"
+  },
+  {
+    "tool": "FFmpeg",
+    "category": "Bitstream",
+    "command": "ffmpeg --enable-bsf=BSF",
+    "description": "FFmpeg option from Bitstream documentation"
+  },
+  {
+    "tool": "FFmpeg",
+    "category": "Bitstream",
+    "command": "ffmpeg --disable-bsf=BSF",
+    "description": "FFmpeg option from Bitstream documentation"
+  },
+  {
+    "tool": "FFmpeg",
+    "category": "Example",
+    "command": "ffmpeg -i input.mp4 output.mkv",
+    "description": "Convert container format"
+  },
+  {
+    "tool": "FFmpeg",
+    "category": "Example",
+    "command": "ffmpeg -i input.mp4 -vn output.mp3",
+    "description": "Extract audio"
+  },
+  {
+    "tool": "FFmpeg",
+    "category": "Example",
+    "command": "ffmpeg -i input.mp4 -vf scale=1280:720 output.mp4",
+    "description": "Resize video"
+  },
+  {
+    "tool": "FFmpeg",
+    "category": "Example",
+    "command": "ffmpeg -i input.mp4 -crf 23 output.mp4",
+    "description": "Compress video"
+  },
+  {
+    "tool": "FFmpeg",
+    "category": "Example",
+    "command": "ffmpeg -i input.mp4 -ss 00:00:10 -to 00:00:20 clip.mp4",
+    "description": "Cut clip"
+  },
+  {
+    "tool": "FFmpeg",
+    "category": "Example",
+    "command": "ffmpeg -i input.mp4 -vf fps=1 frame_%04d.png",
+    "description": "Extract frames"
+  },
+  {
+    "tool": "FFmpeg",
+    "category": "Example",
+    "command": "ffmpeg -framerate 30 -i frame_%04d.png video.mp4",
+    "description": "Create video from images"
+  },
+  {
+    "tool": "FFmpeg",
+    "category": "Example",
+    "command": "ffmpeg -i input.mp4 output.gif",
+    "description": "Convert video to GIF"
+  },
+  {
+    "tool": "FFmpeg",
+    "category": "Example",
+    "command": "ffmpeg -i input.mp4 -an silent.mp4",
+    "description": "Remove audio"
+  },
+  {
+    "tool": "FFmpeg",
+    "category": "Example",
+    "command": "ffmpeg -i input.mp4 -vf crop=640:480 output.mp4",
+    "description": "Crop video"
+  },
+  {
+    "tool": "ImageMagick",
+    "category": "Option",
+    "command": "magick input.jpg -adaptive-blur output.jpg",
+    "description": "ImageMagick command line option"
+  },
+  {
+    "tool": "ImageMagick",
+    "category": "Option",
+    "command": "magick input.jpg -adaptive-resize output.jpg",
+    "description": "ImageMagick command line option"
+  },
+  {
+    "tool": "ImageMagick",
+    "category": "Option",
+    "command": "magick input.jpg -adaptive-sharpen output.jpg",
+    "description": "ImageMagick command line option"
+  },
+  {
+    "tool": "ImageMagick",
+    "category": "Option",
+    "command": "magick input.jpg -adjoin output.jpg",
+    "description": "ImageMagick command line option"
+  },
+  {
+    "tool": "ImageMagick",
+    "category": "Option",
+    "command": "magick input.jpg -affine output.jpg",
+    "description": "ImageMagick command line option"
+  },
+  {
+    "tool": "ImageMagick",
+    "category": "Option",
+    "command": "magick input.jpg -alpha output.jpg",
+    "description": "ImageMagick command line option"
+  },
+  {
+    "tool": "ImageMagick",
+    "category": "Option",
+    "command": "magick input.jpg -annotate output.jpg",
+    "description": "ImageMagick command line option"
+  },
+  {
+    "tool": "ImageMagick",
+    "category": "Option",
+    "command": "magick input.jpg -antialias output.jpg",
+    "description": "ImageMagick command line option"
+  },
+  {
+    "tool": "ImageMagick",
+    "category": "Option",
+    "command": "magick input.jpg -append output.jpg",
+    "description": "ImageMagick command line option"
+  },
+  {
+    "tool": "ImageMagick",
+    "category": "Option",
+    "command": "magick input.jpg -attenuate output.jpg",
+    "description": "ImageMagick command line option"
+  },
+  {
+    "tool": "ImageMagick",
+    "category": "Option",
+    "command": "magick input.jpg -authenticate output.jpg",
+    "description": "ImageMagick command line option"
+  },
+  {
+    "tool": "ImageMagick",
+    "category": "Option",
+    "command": "magick input.jpg -auto-gamma output.jpg",
+    "description": "ImageMagick command line option"
+  },
+  {
+    "tool": "ImageMagick",
+    "category": "Option",
+    "command": "magick input.jpg -auto-level output.jpg",
+    "description": "ImageMagick command line option"
+  },
+  {
+    "tool": "ImageMagick",
+    "category": "Option",
+    "command": "magick input.jpg -auto-orient output.jpg",
+    "description": "ImageMagick command line option"
+  },
+  {
+    "tool": "ImageMagick",
+    "category": "Option",
+    "command": "magick input.jpg -auto-threshold output.jpg",
+    "description": "ImageMagick command line option"
+  },
+  {
+    "tool": "ImageMagick",
+    "category": "Option",
+    "command": "magick input.jpg -average output.jpg",
+    "description": "ImageMagick command line option"
+  },
+  {
+    "tool": "ImageMagick",
+    "category": "Option",
+    "command": "magick input.jpg -backdrop output.jpg",
+    "description": "ImageMagick command line option"
+  },
+  {
+    "tool": "ImageMagick",
+    "category": "Option",
+    "command": "magick input.jpg -background output.jpg",
+    "description": "ImageMagick command line option"
+  },
+  {
+    "tool": "ImageMagick",
+    "category": "Option",
+    "command": "magick input.jpg -bench output.jpg",
+    "description": "ImageMagick command line option"
+  },
+  {
+    "tool": "ImageMagick",
+    "category": "Option",
+    "command": "magick input.jpg -bias output.jpg",
+    "description": "ImageMagick command line option"
+  },
+  {
+    "tool": "ImageMagick",
+    "category": "Option",
+    "command": "magick input.jpg -bilateral-blur output.jpg",
+    "description": "ImageMagick command line option"
+  },
+  {
+    "tool": "ImageMagick",
+    "category": "Option",
+    "command": "magick input.jpg -black-point-compensation output.jpg",
+    "description": "ImageMagick command line option"
+  },
+  {
+    "tool": "ImageMagick",
+    "category": "Option",
+    "command": "magick input.jpg -black-threshold output.jpg",
+    "description": "ImageMagick command line option"
+  },
+  {
+    "tool": "ImageMagick",
+    "category": "Option",
+    "command": "magick input.jpg -blend output.jpg",
+    "description": "ImageMagick command line option"
+  },
+  {
+    "tool": "ImageMagick",
+    "category": "Option",
+    "command": "magick input.jpg -blue-primary output.jpg",
+    "description": "ImageMagick command line option"
+  },
+  {
+    "tool": "ImageMagick",
+    "category": "Option",
+    "command": "magick input.jpg -blue-shift output.jpg",
+    "description": "ImageMagick command line option"
+  },
+  {
+    "tool": "ImageMagick",
+    "category": "Option",
+    "command": "magick input.jpg -blur output.jpg",
+    "description": "ImageMagick command line option"
+  },
+  {
+    "tool": "ImageMagick",
+    "category": "Option",
+    "command": "magick input.jpg -border output.jpg",
+    "description": "ImageMagick command line option"
+  },
+  {
+    "tool": "ImageMagick",
+    "category": "Option",
+    "command": "magick input.jpg -bordercolor output.jpg",
+    "description": "ImageMagick command line option"
+  },
+  {
+    "tool": "ImageMagick",
+    "category": "Option",
+    "command": "magick input.jpg -borderwidth output.jpg",
+    "description": "ImageMagick command line option"
+  },
+  {
+    "tool": "ImageMagick",
+    "category": "Option",
+    "command": "magick input.jpg -brightness-contrast output.jpg",
+    "description": "ImageMagick command line option"
+  },
+  {
+    "tool": "ImageMagick",
+    "category": "Option",
+    "command": "magick input.jpg -cache output.jpg",
+    "description": "ImageMagick command line option"
+  },
+  {
+    "tool": "ImageMagick",
+    "category": "Option",
+    "command": "magick input.jpg -canny output.jpg",
+    "description": "ImageMagick command line option"
+  },
+  {
+    "tool": "ImageMagick",
+    "category": "Option",
+    "command": "magick input.jpg -caption output.jpg",
+    "description": "ImageMagick command line option"
+  },
+  {
+    "tool": "ImageMagick",
+    "category": "Option",
+    "command": "magick input.jpg -cdl output.jpg",
+    "description": "ImageMagick command line option"
+  },
+  {
+    "tool": "ImageMagick",
+    "category": "Option",
+    "command": "magick input.jpg -channel output.jpg",
+    "description": "ImageMagick command line option"
+  },
+  {
+    "tool": "ImageMagick",
+    "category": "Option",
+    "command": "magick input.jpg -channel-fx output.jpg",
+    "description": "ImageMagick command line option"
+  },
+  {
+    "tool": "ImageMagick",
+    "category": "Option",
+    "command": "magick input.jpg -charcoal output.jpg",
+    "description": "ImageMagick command line option"
+  },
+  {
+    "tool": "ImageMagick",
+    "category": "Option",
+    "command": "magick input.jpg -chop output.jpg",
+    "description": "ImageMagick command line option"
+  },
+  {
+    "tool": "ImageMagick",
+    "category": "Option",
+    "command": "magick input.jpg -clahe output.jpg",
+    "description": "ImageMagick command line option"
+  },
+  {
+    "tool": "ImageMagick",
+    "category": "Option",
+    "command": "magick input.jpg -clamp output.jpg",
+    "description": "ImageMagick command line option"
+  },
+  {
+    "tool": "ImageMagick",
+    "category": "Option",
+    "command": "magick input.jpg -clip output.jpg",
+    "description": "ImageMagick command line option"
+  },
+  {
+    "tool": "ImageMagick",
+    "category": "Option",
+    "command": "magick input.jpg -clip-mask output.jpg",
+    "description": "ImageMagick command line option"
+  },
+  {
+    "tool": "ImageMagick",
+    "category": "Option",
+    "command": "magick input.jpg -clip-path output.jpg",
+    "description": "ImageMagick command line option"
+  },
+  {
+    "tool": "ImageMagick",
+    "category": "Option",
+    "command": "magick input.jpg -clone output.jpg",
+    "description": "ImageMagick command line option"
+  },
+  {
+    "tool": "ImageMagick",
+    "category": "Option",
+    "command": "magick input.jpg -clut output.jpg",
+    "description": "ImageMagick command line option"
+  },
+  {
+    "tool": "ImageMagick",
+    "category": "Option",
+    "command": "magick input.jpg -coalesce output.jpg",
+    "description": "ImageMagick command line option"
+  },
+  {
+    "tool": "ImageMagick",
+    "category": "Option",
+    "command": "magick input.jpg -colorize output.jpg",
+    "description": "ImageMagick command line option"
+  },
+  {
+    "tool": "ImageMagick",
+    "category": "Option",
+    "command": "magick input.jpg -colormap output.jpg",
+    "description": "ImageMagick command line option"
+  },
+  {
+    "tool": "ImageMagick",
+    "category": "Option",
+    "command": "magick input.jpg -colors output.jpg",
+    "description": "ImageMagick command line option"
+  },
+  {
+    "tool": "ImageMagick",
+    "category": "Option",
+    "command": "magick input.jpg -color-matrix output.jpg",
+    "description": "ImageMagick command line option"
+  },
+  {
+    "tool": "ImageMagick",
+    "category": "Option",
+    "command": "magick input.jpg -colorspace output.jpg",
+    "description": "ImageMagick command line option"
+  },
+  {
+    "tool": "ImageMagick",
+    "category": "Option",
+    "command": "magick input.jpg -color-threshold output.jpg",
+    "description": "ImageMagick command line option"
+  },
+  {
+    "tool": "ImageMagick",
+    "category": "Option",
+    "command": "magick input.jpg -combine output.jpg",
+    "description": "ImageMagick command line option"
+  },
+  {
+    "tool": "ImageMagick",
+    "category": "Option",
+    "command": "magick input.jpg -comment output.jpg",
+    "description": "ImageMagick command line option"
+  },
+  {
+    "tool": "ImageMagick",
+    "category": "Option",
+    "command": "magick input.jpg -compare output.jpg",
+    "description": "ImageMagick command line option"
+  },
+  {
+    "tool": "ImageMagick",
+    "category": "Option",
+    "command": "magick input.jpg -complex output.jpg",
+    "description": "ImageMagick command line option"
+  },
+  {
+    "tool": "ImageMagick",
+    "category": "Option",
+    "command": "magick input.jpg -compose output.jpg",
+    "description": "ImageMagick command line option"
+  },
+  {
+    "tool": "ImageMagick",
+    "category": "Option",
+    "command": "magick input.jpg -composite output.jpg",
+    "description": "ImageMagick command line option"
+  },
+  {
+    "tool": "ImageMagick",
+    "category": "Option",
+    "command": "magick input.jpg -compress output.jpg",
+    "description": "ImageMagick command line option"
+  },
+  {
+    "tool": "ImageMagick",
+    "category": "Option",
+    "command": "magick input.jpg -connected-components output.jpg",
+    "description": "ImageMagick command line option"
+  },
+  {
+    "tool": "ImageMagick",
+    "category": "Option",
+    "command": "magick input.jpg -contrast output.jpg",
+    "description": "ImageMagick command line option"
+  },
+  {
+    "tool": "ImageMagick",
+    "category": "Option",
+    "command": "magick input.jpg -contrast-stretch output.jpg",
+    "description": "ImageMagick command line option"
+  },
+  {
+    "tool": "ImageMagick",
+    "category": "Option",
+    "command": "magick input.jpg -convolve output.jpg",
+    "description": "ImageMagick command line option"
+  },
+  {
+    "tool": "ImageMagick",
+    "category": "Option",
+    "command": "magick input.jpg -copy output.jpg",
+    "description": "ImageMagick command line option"
+  },
+  {
+    "tool": "ImageMagick",
+    "category": "Option",
+    "command": "magick input.jpg -crop output.jpg",
+    "description": "ImageMagick command line option"
+  },
+  {
+    "tool": "ImageMagick",
+    "category": "Option",
+    "command": "magick input.jpg -cycle output.jpg",
+    "description": "ImageMagick command line option"
+  },
+  {
+    "tool": "ImageMagick",
+    "category": "Option",
+    "command": "magick input.jpg -debug output.jpg",
+    "description": "ImageMagick command line option"
+  },
+  {
+    "tool": "ImageMagick",
+    "category": "Option",
+    "command": "magick input.jpg -decipher output.jpg",
+    "description": "ImageMagick command line option"
+  },
+  {
+    "tool": "ImageMagick",
+    "category": "Option",
+    "command": "magick input.jpg -deconstruct output.jpg",
+    "description": "ImageMagick command line option"
+  },
+  {
+    "tool": "ImageMagick",
+    "category": "Option",
+    "command": "magick input.jpg -define output.jpg",
+    "description": "ImageMagick command line option"
+  },
+  {
+    "tool": "ImageMagick",
+    "category": "Option",
+    "command": "magick input.jpg -delay output.jpg",
+    "description": "ImageMagick command line option"
+  },
+  {
+    "tool": "ImageMagick",
+    "category": "Option",
+    "command": "magick input.jpg -delete output.jpg",
+    "description": "ImageMagick command line option"
+  },
+  {
+    "tool": "ImageMagick",
+    "category": "Option",
+    "command": "magick input.jpg -density output.jpg",
+    "description": "ImageMagick command line option"
+  },
+  {
+    "tool": "ImageMagick",
+    "category": "Option",
+    "command": "magick input.jpg -depth output.jpg",
+    "description": "ImageMagick command line option"
+  },
+  {
+    "tool": "ImageMagick",
+    "category": "Option",
+    "command": "magick input.jpg -descend output.jpg",
+    "description": "ImageMagick command line option"
+  },
+  {
+    "tool": "ImageMagick",
+    "category": "Option",
+    "command": "magick input.jpg -deskew output.jpg",
+    "description": "ImageMagick command line option"
+  },
+  {
+    "tool": "ImageMagick",
+    "category": "Option",
+    "command": "magick input.jpg -despeckle output.jpg",
+    "description": "ImageMagick command line option"
+  },
+  {
+    "tool": "ImageMagick",
+    "category": "Option",
+    "command": "magick input.jpg -direction output.jpg",
+    "description": "ImageMagick command line option"
+  },
+  {
+    "tool": "ImageMagick",
+    "category": "Option",
+    "command": "magick input.jpg -displace output.jpg",
+    "description": "ImageMagick command line option"
+  },
+  {
+    "tool": "ImageMagick",
+    "category": "Option",
+    "command": "magick input.jpg -display output.jpg",
+    "description": "ImageMagick command line option"
+  },
+  {
+    "tool": "ImageMagick",
+    "category": "Option",
+    "command": "magick input.jpg -dispose output.jpg",
+    "description": "ImageMagick command line option"
+  },
+  {
+    "tool": "ImageMagick",
+    "category": "Option",
+    "command": "magick input.jpg -dissimilarity-threshold output.jpg",
+    "description": "ImageMagick command line option"
+  },
+  {
+    "tool": "ImageMagick",
+    "category": "Option",
+    "command": "magick input.jpg -dissolve output.jpg",
+    "description": "ImageMagick command line option"
+  },
+  {
+    "tool": "ImageMagick",
+    "category": "Option",
+    "command": "magick input.jpg -distort output.jpg",
+    "description": "ImageMagick command line option"
+  },
+  {
+    "tool": "ImageMagick",
+    "category": "Option",
+    "command": "magick input.jpg -distribute-cache output.jpg",
+    "description": "ImageMagick command line option"
+  },
+  {
+    "tool": "ImageMagick",
+    "category": "Option",
+    "command": "magick input.jpg -dither output.jpg",
+    "description": "ImageMagick command line option"
+  },
+  {
+    "tool": "ImageMagick",
+    "category": "Option",
+    "command": "magick input.jpg -draw output.jpg",
+    "description": "ImageMagick command line option"
+  },
+  {
+    "tool": "ImageMagick",
+    "category": "Option",
+    "command": "magick input.jpg -duplicate output.jpg",
+    "description": "ImageMagick command line option"
+  },
+  {
+    "tool": "ImageMagick",
+    "category": "Option",
+    "command": "magick input.jpg -edge output.jpg",
+    "description": "ImageMagick command line option"
+  },
+  {
+    "tool": "ImageMagick",
+    "category": "Option",
+    "command": "magick input.jpg -emboss output.jpg",
+    "description": "ImageMagick command line option"
+  },
+  {
+    "tool": "ImageMagick",
+    "category": "Option",
+    "command": "magick input.jpg -encipher output.jpg",
+    "description": "ImageMagick command line option"
+  },
+  {
+    "tool": "ImageMagick",
+    "category": "Option",
+    "command": "magick input.jpg -encoding output.jpg",
+    "description": "ImageMagick command line option"
+  },
+  {
+    "tool": "ImageMagick",
+    "category": "Option",
+    "command": "magick input.jpg -endian output.jpg",
+    "description": "ImageMagick command line option"
+  },
+  {
+    "tool": "ImageMagick",
+    "category": "Option",
+    "command": "magick input.jpg -enhance output.jpg",
+    "description": "ImageMagick command line option"
+  },
+  {
+    "tool": "ImageMagick",
+    "category": "Option",
+    "command": "magick input.jpg -equalize output.jpg",
+    "description": "ImageMagick command line option"
+  },
+  {
+    "tool": "ImageMagick",
+    "category": "Option",
+    "command": "magick input.jpg -evaluate output.jpg",
+    "description": "ImageMagick command line option"
+  },
+  {
+    "tool": "ImageMagick",
+    "category": "Option",
+    "command": "magick input.jpg -evaluate-sequence output.jpg",
+    "description": "ImageMagick command line option"
+  },
+  {
+    "tool": "ImageMagick",
+    "category": "Option",
+    "command": "magick input.jpg -exit output.jpg",
+    "description": "ImageMagick command line option"
+  },
+  {
+    "tool": "ImageMagick",
+    "category": "Option",
+    "command": "magick input.jpg -extent output.jpg",
+    "description": "ImageMagick command line option"
+  },
+  {
+    "tool": "ImageMagick",
+    "category": "Option",
+    "command": "magick input.jpg -extract output.jpg",
+    "description": "ImageMagick command line option"
+  },
+  {
+    "tool": "ImageMagick",
+    "category": "Option",
+    "command": "magick input.jpg -family output.jpg",
+    "description": "ImageMagick command line option"
+  },
+  {
+    "tool": "ImageMagick",
+    "category": "Option",
+    "command": "magick input.jpg -features output.jpg",
+    "description": "ImageMagick command line option"
+  },
+  {
+    "tool": "ImageMagick",
+    "category": "Option",
+    "command": "magick input.jpg -fft output.jpg",
+    "description": "ImageMagick command line option"
+  },
+  {
+    "tool": "ImageMagick",
+    "category": "Option",
+    "command": "magick input.jpg -fill output.jpg",
+    "description": "ImageMagick command line option"
+  },
+  {
+    "tool": "ImageMagick",
+    "category": "Option",
+    "command": "magick input.jpg -filter output.jpg",
+    "description": "ImageMagick command line option"
+  },
+  {
+    "tool": "ImageMagick",
+    "category": "Option",
+    "command": "magick input.jpg -flatten output.jpg",
+    "description": "ImageMagick command line option"
+  },
+  {
+    "tool": "ImageMagick",
+    "category": "Option",
+    "command": "magick input.jpg -flip output.jpg",
+    "description": "ImageMagick command line option"
+  },
+  {
+    "tool": "ImageMagick",
+    "category": "Option",
+    "command": "magick input.jpg -floodfill output.jpg",
+    "description": "ImageMagick command line option"
+  },
+  {
+    "tool": "ImageMagick",
+    "category": "Option",
+    "command": "magick input.jpg -flop output.jpg",
+    "description": "ImageMagick command line option"
+  },
+  {
+    "tool": "ImageMagick",
+    "category": "Option",
+    "command": "magick input.jpg -font output.jpg",
+    "description": "ImageMagick command line option"
+  },
+  {
+    "tool": "ImageMagick",
+    "category": "Option",
+    "command": "magick input.jpg -foreground output.jpg",
+    "description": "ImageMagick command line option"
+  },
+  {
+    "tool": "ImageMagick",
+    "category": "Option",
+    "command": "magick input.jpg -format output.jpg",
+    "description": "ImageMagick command line option"
+  },
+  {
+    "tool": "ImageMagick",
+    "category": "Option",
+    "command": "magick input.jpg -frame output.jpg",
+    "description": "ImageMagick command line option"
+  },
+  {
+    "tool": "ImageMagick",
+    "category": "Option",
+    "command": "magick input.jpg -function output.jpg",
+    "description": "ImageMagick command line option"
+  },
+  {
+    "tool": "ImageMagick",
+    "category": "Option",
+    "command": "magick input.jpg -fuzz output.jpg",
+    "description": "ImageMagick command line option"
+  },
+  {
+    "tool": "ImageMagick",
+    "category": "Option",
+    "command": "magick input.jpg -fx output.jpg",
+    "description": "ImageMagick command line option"
+  },
+  {
+    "tool": "ImageMagick",
+    "category": "Option",
+    "command": "magick input.jpg -gamma output.jpg",
+    "description": "ImageMagick command line option"
+  },
+  {
+    "tool": "ImageMagick",
+    "category": "Option",
+    "command": "magick input.jpg -gaussian-blur output.jpg",
+    "description": "ImageMagick command line option"
+  },
+  {
+    "tool": "ImageMagick",
+    "category": "Option",
+    "command": "magick input.jpg -geometry output.jpg",
+    "description": "ImageMagick command line option"
+  },
+  {
+    "tool": "ImageMagick",
+    "category": "Option",
+    "command": "magick input.jpg -gravity output.jpg",
+    "description": "ImageMagick command line option"
+  },
+  {
+    "tool": "ImageMagick",
+    "category": "Option",
+    "command": "magick input.jpg -grayscale output.jpg",
+    "description": "ImageMagick command line option"
+  },
+  {
+    "tool": "ImageMagick",
+    "category": "Option",
+    "command": "magick input.jpg -green-primary output.jpg",
+    "description": "ImageMagick command line option"
+  },
+  {
+    "tool": "ImageMagick",
+    "category": "Option",
+    "command": "magick input.jpg -hald-clut output.jpg",
+    "description": "ImageMagick command line option"
+  },
+  {
+    "tool": "ImageMagick",
+    "category": "Option",
+    "command": "magick input.jpg -help output.jpg",
+    "description": "ImageMagick command line option"
+  },
+  {
+    "tool": "ImageMagick",
+    "category": "Option",
+    "command": "magick input.jpg -highlight-color output.jpg",
+    "description": "ImageMagick command line option"
+  },
+  {
+    "tool": "ImageMagick",
+    "category": "Option",
+    "command": "magick input.jpg -hough-lines output.jpg",
+    "description": "ImageMagick command line option"
+  },
+  {
+    "tool": "ImageMagick",
+    "category": "Option",
+    "command": "magick input.jpg -iconGeometry output.jpg",
+    "description": "ImageMagick command line option"
+  },
+  {
+    "tool": "ImageMagick",
+    "category": "Option",
+    "command": "magick input.jpg -iconic output.jpg",
+    "description": "ImageMagick command line option"
+  },
+  {
+    "tool": "ImageMagick",
+    "category": "Option",
+    "command": "magick input.jpg -identify output.jpg",
+    "description": "ImageMagick command line option"
+  },
+  {
+    "tool": "ImageMagick",
+    "category": "Option",
+    "command": "magick input.jpg -ift output.jpg",
+    "description": "ImageMagick command line option"
+  },
+  {
+    "tool": "ImageMagick",
+    "category": "Option",
+    "command": "magick input.jpg -illuminant output.jpg",
+    "description": "ImageMagick command line option"
+  },
+  {
+    "tool": "ImageMagick",
+    "category": "Option",
+    "command": "magick input.jpg -immutable output.jpg",
+    "description": "ImageMagick command line option"
+  },
+  {
+    "tool": "ImageMagick",
+    "category": "Option",
+    "command": "magick input.jpg -implode output.jpg",
+    "description": "ImageMagick command line option"
+  },
+  {
+    "tool": "ImageMagick",
+    "category": "Option",
+    "command": "magick input.jpg -insert output.jpg",
+    "description": "ImageMagick command line option"
+  },
+  {
+    "tool": "ImageMagick",
+    "category": "Option",
+    "command": "magick input.jpg -intensity output.jpg",
+    "description": "ImageMagick command line option"
+  },
+  {
+    "tool": "ImageMagick",
+    "category": "Option",
+    "command": "magick input.jpg -intent output.jpg",
+    "description": "ImageMagick command line option"
+  },
+  {
+    "tool": "ImageMagick",
+    "category": "Option",
+    "command": "magick input.jpg -interlace output.jpg",
+    "description": "ImageMagick command line option"
+  },
+  {
+    "tool": "ImageMagick",
+    "category": "Option",
+    "command": "magick input.jpg -interline-spacing output.jpg",
+    "description": "ImageMagick command line option"
+  },
+  {
+    "tool": "ImageMagick",
+    "category": "Option",
+    "command": "magick input.jpg -interpolate output.jpg",
+    "description": "ImageMagick command line option"
+  },
+  {
+    "tool": "ImageMagick",
+    "category": "Option",
+    "command": "magick input.jpg -interpolative-resize output.jpg",
+    "description": "ImageMagick command line option"
+  },
+  {
+    "tool": "ImageMagick",
+    "category": "Option",
+    "command": "magick input.jpg -interword-spacing output.jpg",
+    "description": "ImageMagick command line option"
+  },
+  {
+    "tool": "ImageMagick",
+    "category": "Option",
+    "command": "magick input.jpg -integral output.jpg",
+    "description": "ImageMagick command line option"
+  },
+  {
+    "tool": "ImageMagick",
+    "category": "Option",
+    "command": "magick input.jpg -kerning output.jpg",
+    "description": "ImageMagick command line option"
+  },
+  {
+    "tool": "ImageMagick",
+    "category": "Option",
+    "command": "magick input.jpg -kmeans output.jpg",
+    "description": "ImageMagick command line option"
+  },
+  {
+    "tool": "ImageMagick",
+    "category": "Option",
+    "command": "magick input.jpg -kuwahara output.jpg",
+    "description": "ImageMagick command line option"
+  },
+  {
+    "tool": "ImageMagick",
+    "category": "Option",
+    "command": "magick input.jpg -label output.jpg",
+    "description": "ImageMagick command line option"
+  },
+  {
+    "tool": "ImageMagick",
+    "category": "Option",
+    "command": "magick input.jpg -lat output.jpg",
+    "description": "ImageMagick command line option"
+  },
+  {
+    "tool": "ImageMagick",
+    "category": "Option",
+    "command": "magick input.jpg -layers output.jpg",
+    "description": "ImageMagick command line option"
+  },
+  {
+    "tool": "ImageMagick",
+    "category": "Option",
+    "command": "magick input.jpg -level output.jpg",
+    "description": "ImageMagick command line option"
+  },
+  {
+    "tool": "ImageMagick",
+    "category": "Option",
+    "command": "magick input.jpg -level-colors output.jpg",
+    "description": "ImageMagick command line option"
+  },
+  {
+    "tool": "ImageMagick",
+    "category": "Option",
+    "command": "magick input.jpg -limit output.jpg",
+    "description": "ImageMagick command line option"
+  },
+  {
+    "tool": "ImageMagick",
+    "category": "Option",
+    "command": "magick input.jpg -linear-stretch output.jpg",
+    "description": "ImageMagick command line option"
+  },
+  {
+    "tool": "ImageMagick",
+    "category": "Option",
+    "command": "magick input.jpg -linewidth output.jpg",
+    "description": "ImageMagick command line option"
+  },
+  {
+    "tool": "ImageMagick",
+    "category": "Option",
+    "command": "magick input.jpg -liquid-rescale output.jpg",
+    "description": "ImageMagick command line option"
+  },
+  {
+    "tool": "ImageMagick",
+    "category": "Option",
+    "command": "magick input.jpg -list output.jpg",
+    "description": "ImageMagick command line option"
+  },
+  {
+    "tool": "ImageMagick",
+    "category": "Option",
+    "command": "magick input.jpg -log output.jpg",
+    "description": "ImageMagick command line option"
+  },
+  {
+    "tool": "ImageMagick",
+    "category": "Option",
+    "command": "magick input.jpg -loop output.jpg",
+    "description": "ImageMagick command line option"
+  },
+  {
+    "tool": "ImageMagick",
+    "category": "Option",
+    "command": "magick input.jpg -lowlight-color output.jpg",
+    "description": "ImageMagick command line option"
+  },
+  {
+    "tool": "ImageMagick",
+    "category": "Option",
+    "command": "magick input.jpg -magnify output.jpg",
+    "description": "ImageMagick command line option"
+  },
+  {
+    "tool": "ImageMagick",
+    "category": "Option",
+    "command": "magick input.jpg -map output.jpg",
+    "description": "ImageMagick command line option"
+  },
+  {
+    "tool": "ImageMagick",
+    "category": "Option",
+    "command": "magick input.jpg -mattecolor output.jpg",
+    "description": "ImageMagick command line option"
+  },
+  {
+    "tool": "ImageMagick",
+    "category": "Option",
+    "command": "magick input.jpg -maximum output.jpg",
+    "description": "ImageMagick command line option"
+  },
+  {
+    "tool": "ImageMagick",
+    "category": "Option",
+    "command": "magick input.jpg -median output.jpg",
+    "description": "ImageMagick command line option"
+  },
+  {
+    "tool": "ImageMagick",
+    "category": "Option",
+    "command": "magick input.jpg -mean-shift output.jpg",
+    "description": "ImageMagick command line option"
+  },
+  {
+    "tool": "ImageMagick",
+    "category": "Option",
+    "command": "magick input.jpg -metric output.jpg",
+    "description": "ImageMagick command line option"
+  },
+  {
+    "tool": "ImageMagick",
+    "category": "Option",
+    "command": "magick input.jpg -minimum output.jpg",
+    "description": "ImageMagick command line option"
+  },
+  {
+    "tool": "ImageMagick",
+    "category": "Option",
+    "command": "magick input.jpg -mode output.jpg",
+    "description": "ImageMagick command line option"
+  },
+  {
+    "tool": "ImageMagick",
+    "category": "Option",
+    "command": "magick input.jpg -modulate output.jpg",
+    "description": "ImageMagick command line option"
+  },
+  {
+    "tool": "ImageMagick",
+    "category": "Option",
+    "command": "magick input.jpg -moments output.jpg",
+    "description": "ImageMagick command line option"
+  },
+  {
+    "tool": "ImageMagick",
+    "category": "Option",
+    "command": "magick input.jpg -monitor output.jpg",
+    "description": "ImageMagick command line option"
+  },
+  {
+    "tool": "ImageMagick",
+    "category": "Option",
+    "command": "magick input.jpg -monochrome output.jpg",
+    "description": "ImageMagick command line option"
+  },
+  {
+    "tool": "ImageMagick",
+    "category": "Option",
+    "command": "magick input.jpg -morph output.jpg",
+    "description": "ImageMagick command line option"
+  },
+  {
+    "tool": "ImageMagick",
+    "category": "Option",
+    "command": "magick input.jpg -morphology output.jpg",
+    "description": "ImageMagick command line option"
+  },
+  {
+    "tool": "ImageMagick",
+    "category": "Option",
+    "command": "magick input.jpg -mosaic output.jpg",
+    "description": "ImageMagick command line option"
+  },
+  {
+    "tool": "ImageMagick",
+    "category": "Option",
+    "command": "magick input.jpg -motion-blur output.jpg",
+    "description": "ImageMagick command line option"
+  },
+  {
+    "tool": "ImageMagick",
+    "category": "Option",
+    "command": "magick input.jpg -name output.jpg",
+    "description": "ImageMagick command line option"
+  },
+  {
+    "tool": "ImageMagick",
+    "category": "Option",
+    "command": "magick input.jpg -negate output.jpg",
+    "description": "ImageMagick command line option"
+  },
+  {
+    "tool": "ImageMagick",
+    "category": "Option",
+    "command": "magick input.jpg -noise output.jpg",
+    "description": "ImageMagick command line option"
+  },
+  {
+    "tool": "ImageMagick",
+    "category": "Option",
+    "command": "magick input.jpg -normalize output.jpg",
+    "description": "ImageMagick command line option"
+  },
+  {
+    "tool": "ImageMagick",
+    "category": "Option",
+    "command": "magick input.jpg -opaque output.jpg",
+    "description": "ImageMagick command line option"
+  },
+  {
+    "tool": "ImageMagick",
+    "category": "Option",
+    "command": "magick input.jpg -ordered-dither output.jpg",
+    "description": "ImageMagick command line option"
+  },
+  {
+    "tool": "ImageMagick",
+    "category": "Option",
+    "command": "magick input.jpg -orient output.jpg",
+    "description": "ImageMagick command line option"
+  },
+  {
+    "tool": "ImageMagick",
+    "category": "Option",
+    "command": "magick input.jpg -page output.jpg",
+    "description": "ImageMagick command line option"
+  },
+  {
+    "tool": "ImageMagick",
+    "category": "Option",
+    "command": "magick input.jpg -paint output.jpg",
+    "description": "ImageMagick command line option"
+  },
+  {
+    "tool": "ImageMagick",
+    "category": "Option",
+    "command": "magick input.jpg -path output.jpg",
+    "description": "ImageMagick command line option"
+  },
+  {
+    "tool": "ImageMagick",
+    "category": "Option",
+    "command": "magick input.jpg -pause output.jpg",
+    "description": "ImageMagick command line option"
+  },
+  {
+    "tool": "ImageMagick",
+    "category": "Option",
+    "command": "magick input.jpg -perceptible output.jpg",
+    "description": "ImageMagick command line option"
+  },
+  {
+    "tool": "ImageMagick",
+    "category": "Option",
+    "command": "magick input.jpg -ping output.jpg",
+    "description": "ImageMagick command line option"
+  },
+  {
+    "tool": "ImageMagick",
+    "category": "Option",
+    "command": "magick input.jpg -pointsize output.jpg",
+    "description": "ImageMagick command line option"
+  },
+  {
+    "tool": "ImageMagick",
+    "category": "Option",
+    "command": "magick input.jpg -polaroid output.jpg",
+    "description": "ImageMagick command line option"
+  },
+  {
+    "tool": "ImageMagick",
+    "category": "Option",
+    "command": "magick input.jpg -poly output.jpg",
+    "description": "ImageMagick command line option"
+  },
+  {
+    "tool": "ImageMagick",
+    "category": "Option",
+    "command": "magick input.jpg -posterize output.jpg",
+    "description": "ImageMagick command line option"
+  },
+  {
+    "tool": "ImageMagick",
+    "category": "Option",
+    "command": "magick input.jpg -precision output.jpg",
+    "description": "ImageMagick command line option"
+  },
+  {
+    "tool": "ImageMagick",
+    "category": "Option",
+    "command": "magick input.jpg -preview output.jpg",
+    "description": "ImageMagick command line option"
+  },
+  {
+    "tool": "ImageMagick",
+    "category": "Option",
+    "command": "magick input.jpg -print output.jpg",
+    "description": "ImageMagick command line option"
+  },
+  {
+    "tool": "ImageMagick",
+    "category": "Option",
+    "command": "magick input.jpg -process output.jpg",
+    "description": "ImageMagick command line option"
+  },
+  {
+    "tool": "ImageMagick",
+    "category": "Option",
+    "command": "magick input.jpg -profile output.jpg",
+    "description": "ImageMagick command line option"
+  },
+  {
+    "tool": "ImageMagick",
+    "category": "Option",
+    "command": "magick input.jpg -quality output.jpg",
+    "description": "ImageMagick command line option"
+  },
+  {
+    "tool": "ImageMagick",
+    "category": "Option",
+    "command": "magick input.jpg -quantize output.jpg",
+    "description": "ImageMagick command line option"
+  },
+  {
+    "tool": "ImageMagick",
+    "category": "Option",
+    "command": "magick input.jpg -quiet output.jpg",
+    "description": "ImageMagick command line option"
+  },
+  {
+    "tool": "ImageMagick",
+    "category": "Option",
+    "command": "magick input.jpg -raise output.jpg",
+    "description": "ImageMagick command line option"
+  },
+  {
+    "tool": "ImageMagick",
+    "category": "Option",
+    "command": "magick input.jpg -random-threshold output.jpg",
+    "description": "ImageMagick command line option"
+  },
+  {
+    "tool": "ImageMagick",
+    "category": "Option",
+    "command": "magick input.jpg -range-threshold output.jpg",
+    "description": "ImageMagick command line option"
+  },
+  {
+    "tool": "ImageMagick",
+    "category": "Option",
+    "command": "magick input.jpg -read output.jpg",
+    "description": "ImageMagick command line option"
+  },
+  {
+    "tool": "ImageMagick",
+    "category": "Option",
+    "command": "magick input.jpg -read-mask output.jpg",
+    "description": "ImageMagick command line option"
+  },
+  {
+    "tool": "ImageMagick",
+    "category": "Option",
+    "command": "magick input.jpg -red-primary output.jpg",
+    "description": "ImageMagick command line option"
+  },
+  {
+    "tool": "ImageMagick",
+    "category": "Option",
+    "command": "magick input.jpg -regard-warnings output.jpg",
+    "description": "ImageMagick command line option"
+  },
+  {
+    "tool": "ImageMagick",
+    "category": "Option",
+    "command": "magick input.jpg -remap output.jpg",
+    "description": "ImageMagick command line option"
+  },
+  {
+    "tool": "ImageMagick",
+    "category": "Option",
+    "command": "magick input.jpg -region output.jpg",
+    "description": "ImageMagick command line option"
+  },
+  {
+    "tool": "ImageMagick",
+    "category": "Option",
+    "command": "magick input.jpg -remote output.jpg",
+    "description": "ImageMagick command line option"
+  },
+  {
+    "tool": "ImageMagick",
+    "category": "Option",
+    "command": "magick input.jpg -render output.jpg",
+    "description": "ImageMagick command line option"
+  },
+  {
+    "tool": "ImageMagick",
+    "category": "Option",
+    "command": "magick input.jpg -repage output.jpg",
+    "description": "ImageMagick command line option"
+  },
+  {
+    "tool": "ImageMagick",
+    "category": "Option",
+    "command": "magick input.jpg -resample output.jpg",
+    "description": "ImageMagick command line option"
+  },
+  {
+    "tool": "ImageMagick",
+    "category": "Option",
+    "command": "magick input.jpg -reshape output.jpg",
+    "description": "ImageMagick command line option"
+  },
+  {
+    "tool": "ImageMagick",
+    "category": "Option",
+    "command": "magick input.jpg -resize output.jpg",
+    "description": "ImageMagick command line option"
+  },
+  {
+    "tool": "ImageMagick",
+    "category": "Option",
+    "command": "magick input.jpg -respect-parentheses output.jpg",
+    "description": "ImageMagick command line option"
+  },
+  {
+    "tool": "ImageMagick",
+    "category": "Option",
+    "command": "magick input.jpg -reverse output.jpg",
+    "description": "ImageMagick command line option"
+  },
+  {
+    "tool": "ImageMagick",
+    "category": "Option",
+    "command": "magick input.jpg -roll output.jpg",
+    "description": "ImageMagick command line option"
+  },
+  {
+    "tool": "ImageMagick",
+    "category": "Option",
+    "command": "magick input.jpg -rotate output.jpg",
+    "description": "ImageMagick command line option"
+  },
+  {
+    "tool": "ImageMagick",
+    "category": "Option",
+    "command": "magick input.jpg -rotational-blur output.jpg",
+    "description": "ImageMagick command line option"
+  },
+  {
+    "tool": "ImageMagick",
+    "category": "Option",
+    "command": "magick input.jpg -sample output.jpg",
+    "description": "ImageMagick command line option"
+  },
+  {
+    "tool": "ImageMagick",
+    "category": "Option",
+    "command": "magick input.jpg -sampling-factor output.jpg",
+    "description": "ImageMagick command line option"
+  },
+  {
+    "tool": "ImageMagick",
+    "category": "Option",
+    "command": "magick input.jpg -scale output.jpg",
+    "description": "ImageMagick command line option"
+  },
+  {
+    "tool": "ImageMagick",
+    "category": "Option",
+    "command": "magick input.jpg -scene output.jpg",
+    "description": "ImageMagick command line option"
+  },
+  {
+    "tool": "ImageMagick",
+    "category": "Option",
+    "command": "magick input.jpg -screen output.jpg",
+    "description": "ImageMagick command line option"
+  },
+  {
+    "tool": "ImageMagick",
+    "category": "Option",
+    "command": "magick input.jpg -script output.jpg",
+    "description": "ImageMagick command line option"
+  },
+  {
+    "tool": "ImageMagick",
+    "category": "Option",
+    "command": "magick input.jpg -seed output.jpg",
+    "description": "ImageMagick command line option"
+  },
+  {
+    "tool": "ImageMagick",
+    "category": "Option",
+    "command": "magick input.jpg -segment output.jpg",
+    "description": "ImageMagick command line option"
+  },
+  {
+    "tool": "ImageMagick",
+    "category": "Option",
+    "command": "magick input.jpg -selective-blur output.jpg",
+    "description": "ImageMagick command line option"
+  },
+  {
+    "tool": "ImageMagick",
+    "category": "Option",
+    "command": "magick input.jpg -separate output.jpg",
+    "description": "ImageMagick command line option"
+  },
+  {
+    "tool": "ImageMagick",
+    "category": "Option",
+    "command": "magick input.jpg -sepia-tone output.jpg",
+    "description": "ImageMagick command line option"
+  },
+  {
+    "tool": "ImageMagick",
+    "category": "Option",
+    "command": "magick input.jpg -set output.jpg",
+    "description": "ImageMagick command line option"
+  },
+  {
+    "tool": "ImageMagick",
+    "category": "Option",
+    "command": "magick input.jpg -shade output.jpg",
+    "description": "ImageMagick command line option"
+  },
+  {
+    "tool": "ImageMagick",
+    "category": "Option",
+    "command": "magick input.jpg -shadow output.jpg",
+    "description": "ImageMagick command line option"
+  },
+  {
+    "tool": "ImageMagick",
+    "category": "Option",
+    "command": "magick input.jpg -shared-memory output.jpg",
+    "description": "ImageMagick command line option"
+  },
+  {
+    "tool": "ImageMagick",
+    "category": "Option",
+    "command": "magick input.jpg -sharpen output.jpg",
+    "description": "ImageMagick command line option"
+  },
+  {
+    "tool": "ImageMagick",
+    "category": "Option",
+    "command": "magick input.jpg -shave output.jpg",
+    "description": "ImageMagick command line option"
+  },
+  {
+    "tool": "ImageMagick",
+    "category": "Option",
+    "command": "magick input.jpg -shear output.jpg",
+    "description": "ImageMagick command line option"
+  },
+  {
+    "tool": "ImageMagick",
+    "category": "Option",
+    "command": "magick input.jpg -sigmoidal-contrast output.jpg",
+    "description": "ImageMagick command line option"
+  },
+  {
+    "tool": "ImageMagick",
+    "category": "Option",
+    "command": "magick input.jpg -silent output.jpg",
+    "description": "ImageMagick command line option"
+  },
+  {
+    "tool": "ImageMagick",
+    "category": "Option",
+    "command": "magick input.jpg -similarity-threshold output.jpg",
+    "description": "ImageMagick command line option"
+  },
+  {
+    "tool": "ImageMagick",
+    "category": "Option",
+    "command": "magick input.jpg -size output.jpg",
+    "description": "ImageMagick command line option"
+  },
+  {
+    "tool": "ImageMagick",
+    "category": "Option",
+    "command": "magick input.jpg -sketch output.jpg",
+    "description": "ImageMagick command line option"
+  },
+  {
+    "tool": "ImageMagick",
+    "category": "Option",
+    "command": "magick input.jpg -smush output.jpg",
+    "description": "ImageMagick command line option"
+  },
+  {
+    "tool": "ImageMagick",
+    "category": "Option",
+    "command": "magick input.jpg -snaps output.jpg",
+    "description": "ImageMagick command line option"
+  },
+  {
+    "tool": "ImageMagick",
+    "category": "Option",
+    "command": "magick input.jpg -solarize output.jpg",
+    "description": "ImageMagick command line option"
+  },
+  {
+    "tool": "ImageMagick",
+    "category": "Option",
+    "command": "magick input.jpg -sort-pixels output.jpg",
+    "description": "ImageMagick command line option"
+  },
+  {
+    "tool": "ImageMagick",
+    "category": "Option",
+    "command": "magick input.jpg -sparse-color output.jpg",
+    "description": "ImageMagick command line option"
+  },
+  {
+    "tool": "ImageMagick",
+    "category": "Option",
+    "command": "magick input.jpg -splice output.jpg",
+    "description": "ImageMagick command line option"
+  },
+  {
+    "tool": "ImageMagick",
+    "category": "Option",
+    "command": "magick input.jpg -spread output.jpg",
+    "description": "ImageMagick command line option"
+  },
+  {
+    "tool": "ImageMagick",
+    "category": "Option",
+    "command": "magick input.jpg -statistic output.jpg",
+    "description": "ImageMagick command line option"
+  },
+  {
+    "tool": "ImageMagick",
+    "category": "Option",
+    "command": "magick input.jpg -stegano output.jpg",
+    "description": "ImageMagick command line option"
+  },
+  {
+    "tool": "ImageMagick",
+    "category": "Option",
+    "command": "magick input.jpg -stereo output.jpg",
+    "description": "ImageMagick command line option"
+  },
+  {
+    "tool": "ImageMagick",
+    "category": "Option",
+    "command": "magick input.jpg -storage-type output.jpg",
+    "description": "ImageMagick command line option"
+  },
+  {
+    "tool": "ImageMagick",
+    "category": "Option",
+    "command": "magick input.jpg -stretch output.jpg",
+    "description": "ImageMagick command line option"
+  },
+  {
+    "tool": "ImageMagick",
+    "category": "Option",
+    "command": "magick input.jpg -strip output.jpg",
+    "description": "ImageMagick command line option"
+  },
+  {
+    "tool": "ImageMagick",
+    "category": "Option",
+    "command": "magick input.jpg -stroke output.jpg",
+    "description": "ImageMagick command line option"
+  },
+  {
+    "tool": "ImageMagick",
+    "category": "Option",
+    "command": "magick input.jpg -strokewidth output.jpg",
+    "description": "ImageMagick command line option"
+  },
+  {
+    "tool": "ImageMagick",
+    "category": "Option",
+    "command": "magick input.jpg -style output.jpg",
+    "description": "ImageMagick command line option"
+  },
+  {
+    "tool": "ImageMagick",
+    "category": "Option",
+    "command": "magick input.jpg -subimage-search output.jpg",
+    "description": "ImageMagick command line option"
+  },
+  {
+    "tool": "ImageMagick",
+    "category": "Option",
+    "command": "magick input.jpg -swap output.jpg",
+    "description": "ImageMagick command line option"
+  },
+  {
+    "tool": "ImageMagick",
+    "category": "Option",
+    "command": "magick input.jpg -swirl output.jpg",
+    "description": "ImageMagick command line option"
+  },
+  {
+    "tool": "ImageMagick",
+    "category": "Option",
+    "command": "magick input.jpg -synchronize output.jpg",
+    "description": "ImageMagick command line option"
+  },
+  {
+    "tool": "ImageMagick",
+    "category": "Option",
+    "command": "magick input.jpg -taint output.jpg",
+    "description": "ImageMagick command line option"
+  },
+  {
+    "tool": "ImageMagick",
+    "category": "Option",
+    "command": "magick input.jpg -text-font output.jpg",
+    "description": "ImageMagick command line option"
+  },
+  {
+    "tool": "ImageMagick",
+    "category": "Option",
+    "command": "magick input.jpg -texture output.jpg",
+    "description": "ImageMagick command line option"
+  },
+  {
+    "tool": "ImageMagick",
+    "category": "Option",
+    "command": "magick input.jpg -threshold output.jpg",
+    "description": "ImageMagick command line option"
+  },
+  {
+    "tool": "ImageMagick",
+    "category": "Option",
+    "command": "magick input.jpg -thumbnail output.jpg",
+    "description": "ImageMagick command line option"
+  },
+  {
+    "tool": "ImageMagick",
+    "category": "Option",
+    "command": "magick input.jpg -tile output.jpg",
+    "description": "ImageMagick command line option"
+  },
+  {
+    "tool": "ImageMagick",
+    "category": "Option",
+    "command": "magick input.jpg -tile-offset output.jpg",
+    "description": "ImageMagick command line option"
+  },
+  {
+    "tool": "ImageMagick",
+    "category": "Option",
+    "command": "magick input.jpg -tint output.jpg",
+    "description": "ImageMagick command line option"
+  },
+  {
+    "tool": "ImageMagick",
+    "category": "Option",
+    "command": "magick input.jpg -title output.jpg",
+    "description": "ImageMagick command line option"
+  },
+  {
+    "tool": "ImageMagick",
+    "category": "Option",
+    "command": "magick input.jpg -transform output.jpg",
+    "description": "ImageMagick command line option"
+  },
+  {
+    "tool": "ImageMagick",
+    "category": "Option",
+    "command": "magick input.jpg -transparent output.jpg",
+    "description": "ImageMagick command line option"
+  },
+  {
+    "tool": "ImageMagick",
+    "category": "Option",
+    "command": "magick input.jpg -transparent-color output.jpg",
+    "description": "ImageMagick command line option"
+  },
+  {
+    "tool": "ImageMagick",
+    "category": "Option",
+    "command": "magick input.jpg -transpose output.jpg",
+    "description": "ImageMagick command line option"
+  },
+  {
+    "tool": "ImageMagick",
+    "category": "Option",
+    "command": "magick input.jpg -transverse output.jpg",
+    "description": "ImageMagick command line option"
+  },
+  {
+    "tool": "ImageMagick",
+    "category": "Option",
+    "command": "magick input.jpg -treedepth output.jpg",
+    "description": "ImageMagick command line option"
+  },
+  {
+    "tool": "ImageMagick",
+    "category": "Option",
+    "command": "magick input.jpg -trim output.jpg",
+    "description": "ImageMagick command line option"
+  },
+  {
+    "tool": "ImageMagick",
+    "category": "Option",
+    "command": "magick input.jpg -type output.jpg",
+    "description": "ImageMagick command line option"
+  },
+  {
+    "tool": "ImageMagick",
+    "category": "Option",
+    "command": "magick input.jpg -undercolor output.jpg",
+    "description": "ImageMagick command line option"
+  },
+  {
+    "tool": "ImageMagick",
+    "category": "Option",
+    "command": "magick input.jpg -update output.jpg",
+    "description": "ImageMagick command line option"
+  },
+  {
+    "tool": "ImageMagick",
+    "category": "Option",
+    "command": "magick input.jpg -unique-colors output.jpg",
+    "description": "ImageMagick command line option"
+  },
+  {
+    "tool": "ImageMagick",
+    "category": "Option",
+    "command": "magick input.jpg -units output.jpg",
+    "description": "ImageMagick command line option"
+  },
+  {
+    "tool": "ImageMagick",
+    "category": "Option",
+    "command": "magick input.jpg -unsharp output.jpg",
+    "description": "ImageMagick command line option"
+  },
+  {
+    "tool": "ImageMagick",
+    "category": "Option",
+    "command": "magick input.jpg -verbose output.jpg",
+    "description": "ImageMagick command line option"
+  },
+  {
+    "tool": "ImageMagick",
+    "category": "Option",
+    "command": "magick input.jpg -version output.jpg",
+    "description": "ImageMagick command line option"
+  },
+  {
+    "tool": "ImageMagick",
+    "category": "Option",
+    "command": "magick input.jpg -view output.jpg",
+    "description": "ImageMagick command line option"
+  },
+  {
+    "tool": "ImageMagick",
+    "category": "Option",
+    "command": "magick input.jpg -vignette output.jpg",
+    "description": "ImageMagick command line option"
+  },
+  {
+    "tool": "ImageMagick",
+    "category": "Option",
+    "command": "magick input.jpg -virtual-pixel output.jpg",
+    "description": "ImageMagick command line option"
+  },
+  {
+    "tool": "ImageMagick",
+    "category": "Option",
+    "command": "magick input.jpg -visual output.jpg",
+    "description": "ImageMagick command line option"
+  },
+  {
+    "tool": "ImageMagick",
+    "category": "Option",
+    "command": "magick input.jpg -watermark output.jpg",
+    "description": "ImageMagick command line option"
+  },
+  {
+    "tool": "ImageMagick",
+    "category": "Option",
+    "command": "magick input.jpg -wave output.jpg",
+    "description": "ImageMagick command line option"
+  },
+  {
+    "tool": "ImageMagick",
+    "category": "Option",
+    "command": "magick input.jpg -wavelet-denoise output.jpg",
+    "description": "ImageMagick command line option"
+  },
+  {
+    "tool": "ImageMagick",
+    "category": "Option",
+    "command": "magick input.jpg -weight output.jpg",
+    "description": "ImageMagick command line option"
+  },
+  {
+    "tool": "ImageMagick",
+    "category": "Option",
+    "command": "magick input.jpg -white-balance output.jpg",
+    "description": "ImageMagick command line option"
+  },
+  {
+    "tool": "ImageMagick",
+    "category": "Option",
+    "command": "magick input.jpg -white-point output.jpg",
+    "description": "ImageMagick command line option"
+  },
+  {
+    "tool": "ImageMagick",
+    "category": "Option",
+    "command": "magick input.jpg -white-threshold output.jpg",
+    "description": "ImageMagick command line option"
+  },
+  {
+    "tool": "ImageMagick",
+    "category": "Option",
+    "command": "magick input.jpg -window output.jpg",
+    "description": "ImageMagick command line option"
+  },
+  {
+    "tool": "ImageMagick",
+    "category": "Option",
+    "command": "magick input.jpg -window-group output.jpg",
+    "description": "ImageMagick command line option"
+  },
+  {
+    "tool": "ImageMagick",
+    "category": "Option",
+    "command": "magick input.jpg -word-break output.jpg",
+    "description": "ImageMagick command line option"
+  },
+  {
+    "tool": "ImageMagick",
+    "category": "Option",
+    "command": "magick input.jpg -write output.jpg",
+    "description": "ImageMagick command line option"
+  },
+  {
+    "tool": "ImageMagick",
+    "category": "Option",
+    "command": "magick input.jpg -write-mask output.jpg",
+    "description": "ImageMagick command line option"
+  },
+  {
+    "tool": "ImageMagick",
+    "category": "Example",
+    "command": "magick input.jpg -resize 800x600 output.jpg",
+    "description": "Resize image"
+  },
+  {
+    "tool": "ImageMagick",
+    "category": "Example",
+    "command": "magick input.jpg -blur 0x8 output.jpg",
+    "description": "Blur image"
+  },
+  {
+    "tool": "ImageMagick",
+    "category": "Example",
+    "command": "magick input.jpg -rotate 90 output.jpg",
+    "description": "Rotate image"
+  },
+  {
+    "tool": "ImageMagick",
+    "category": "Example",
+    "command": "magick input.jpg -quality 85 output.jpg",
+    "description": "Compress JPEG"
+  },
+  {
+    "tool": "ImageMagick",
+    "category": "Example",
+    "command": "magick input.png output.webp",
+    "description": "Convert PNG to WebP"
+  },
+  {
+    "tool": "ImageMagick",
+    "category": "Example",
+    "command": "magick *.jpg +append combined.jpg",
+    "description": "Combine horizontally"
+  },
+  {
+    "tool": "ImageMagick",
+    "category": "Example",
+    "command": "magick *.jpg -append combined.jpg",
+    "description": "Combine vertically"
+  }
+]
